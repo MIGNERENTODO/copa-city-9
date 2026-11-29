@@ -378,19 +378,18 @@ window.SITIO = {
   patrocinadores: [],
 
   portada: {
-    jornada: "Jornada 11",
-    fecha: "2026-11-15",
+    jornada: "Jornada 13",
+    fecha: "2026-11-29",
     slides: [
+      {"tag": "Jornada 13 · Semifinal", "img": "assets/noticias/bombarderos-semifinal-portada.jpg", "pos": "88% 40%", "alt": "Bombarderos de Illapel celebra su pase a la semifinal de la Copa City 9", "titulo": "¡Bombarderos a la semifinal!", "bajada": "Illapel venció 16 a 4 a Litoral Maitencillo y completa el cuadro: Pumas, Blessed Barber, Bravos y Bombarderos van por la Copa City 9.", "corto": "Bombarderos a la semifinal", "link": "#articulo-bombarderos-semifinal-jornada-13"},
       {"tag": "Evento especial · 13 de diciembre", "img": "assets/noticias/jonron-derby-portada.jpg", "pos": "left center", "alt": "Los 10 cañoneros del Jonrón Derby de la Copa City 9", "titulo": "Jonrón Derby: los 10 cañoneros", "bajada": "José Rojas, Carlos Gabriel, Cristian Toro, Maikol Matheus y Carlos Javier encabezan la lista. El duelo de cuadrangulares será el domingo 13 de diciembre.", "corto": "Jonrón Derby: los 10 elegidos", "link": "#articulo-jonron-derby-10-canoneros"},
       {"tag": "Juego de Estrellas · 13 de diciembre", "img": "assets/noticias/juego-estrellas-portada.jpg", "pos": "center center", "alt": "Juego de Estrellas de la Copa City 9: Cordilleranos contra Costaneros", "titulo": "Cordilleranos vs. Costaneros", "bajada": "La cordillera y la costa se miden en el Juego de Estrellas. Conoce a los 14 elegidos de cada selección.", "corto": "Juego de Estrellas: los 28 elegidos", "link": "#articulo-juego-estrellas-cordilleranos-costaneros"},
       {"tag": "Regreso · Pumas de Salamanca", "img": "assets/noticias/daniel-carballo-portada.jpg", "pos": "center 30%", "alt": "Daniel “El Loco” Carballo, lanzador de Pumas de Salamanca", "titulo": "Vuelve el loco", "bajada": "Daniel “El Loco” Carballo regresa a La Ligua Park este domingo 22 de noviembre para enfrentar al campeón Guaros de San Felipe.", "corto": "Vuelve “El Loco” Carballo", "link": "#articulo-volvio-la-locura-daniel-carballo"},
       {"tag": "Opinión · Editorial del presidente", "img": "assets/noticias/editorial-tres-meses-portada.jpg", "pos": "center 30%", "alt": "Jugadores de Pumas de Salamanca y Blessed Barber's abrazados en el Estadio La Ligua Park", "titulo": "Tres meses sumando voluntades", "bajada": "De cinco a diez equipos en tres meses. Migner Acosta Yánez hace un balance del trabajo compartido de la directiva de la Copa City 9.", "corto": "Editorial: tres meses sumando voluntades", "link": "#articulo-editorial-tres-meses-sumando-voluntades"},
       {"tag": "Segunda edición · Bienvenidos", "img": "assets/noticias/piratas-v-region-portada.jpg", "pos": "75% 45%", "alt": "Bandera de Los Piratas de la V Región, nuevo equipo de la Copa City 9", "titulo": "¡Al abordaje! Llegan los Piratas", "bajada": "Los Piratas de la V Región se suman oficialmente a la segunda edición de la Copa City 9. Los cupos se están llenando.", "corto": "Llegan los Piratas de la V Región", "link": "#articulo-piratas-v-region-segunda-edicion"},
       {"tag": "Copa City 9 · Segunda edición", "img": "assets/noticias/segunda-edicion-portada.jpg", "pos": "78% 50%", "alt": "Hit de La Calera, Vikingos, Marabinos y Caribe Power, candidatos a la segunda edición de la Copa City 9", "titulo": "Nuevos equipos tocan la puerta", "bajada": "Hit de La Calera ya confirmó para la segunda edición. Vikingos, Marabinos y Caribe Power también quieren estar en la Copa de las 9 ciudades.", "corto": "Segunda edición: nuevos equipos", "link": "#articulo-segunda-edicion-nuevos-equipos"},
-      {"tag": "Jornada 11 · Resultados", "img": "assets/noticias/resultados-jornada-11.jpg", "pos": "30% 50%", "alt": "Resultados de la Jornada 11 de la Copa City 9", "titulo": "Resultados de la Jornada 11", "bajada": "Blessed Barber se afianza en la cima con 21 puntos y Pandas sube al cuarto lugar. Revisa los cinco marcadores y la tabla actualizada.", "corto": "Resultados de la Jornada 11", "link": "#articulo-resultados-jornada-11"},
       {"tag": "Historias de la Copa City 9", "img": "assets/noticias/julio-nunez-portada.jpg", "pos": "100% 30%", "alt": "Julio Núñez, de Bombarderos de Illapel, sostiene el ejemplar de 60,2 kilos en un muelle de la región de Coquimbo", "titulo": "Julio Núñez: del diamante al mar", "bajada": "El jugador de Bombarderos de Illapel fue parte de la tripulación que logró el récord regional de pesca deportiva con un ejemplar de 60,2 kilos.", "corto": "Julio Núñez, récord de pesca", "link": "#articulo-julio-nunez-record-pesca"},
       {"tag": "Historias de la Copa City 9", "img": "assets/noticias/reencuentro-raymundo-simon-portada.jpg", "pos": "53% 30%", "alt": "Simón Velázquez y Raymundo Lezama se abrazan en el Estadio La Ligua Park", "titulo": "Seis años después, el softbol los volvió a juntar", "bajada": "Raymundo Lezama y Simón Velázquez, amigos de Puerto Ordaz, se reencontraron en plena jornada de la Copa City 9.", "corto": "El reencuentro de Raymundo y Simón", "link": "#articulo-reencuentro-raymundo-simon"},
-      {"tag": "Jornada 11 · Crónica", "img": "assets/noticias/pandas-doble-j11-portada.jpg", "pos": "92% 45%", "alt": "Pandas de Quillota celebra con su gente en el Estadio La Ligua Park", "titulo": "¡Pandas gana doble!", "bajada": "Venció a Máster Pumas y a Atléticos del Caribe y se mete en la pelea por la semifinal. Pandas, Bombarderos y Litoral: dos jornadas para decidirlo.", "corto": "Pandas gana doble y pelea la semifinal", "link": "#articulo-pandas-gana-doble-jornada-11"},
       {"tag": "Perfil City 9 · 20 preguntas", "img": "assets/noticias/roberto-cubillan-portada.jpg", "pos": "74% 35%", "alt": "Roberto Cubillán, cátcher de Bombarderos de Illapel, en el turno al bate", "titulo": "20 preguntas con Roberto Cubillán", "bajada": "El cátcher maracucho de Bombarderos de Illapel, doble campeón jonronero, habla de su paso por el béisbol, sus inicios en Chile y su familia.", "corto": "Perfil City 9: Roberto Cubillán", "link": "#articulo-perfil-roberto-cubillan"},
       { tag: "Jornada 11 · Domingo 15 de noviembre", img: "assets/noticias/jornada-11-flyer.jpg", pos: "center 28%", alt: "Programación de la Jornada 11 de la Copa City 9",
         titulo: "Jornada 11: cinco juegos este domingo",
@@ -564,6 +563,139 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "bombarderos-semifinal-jornada-13",
+      "tipo": "noticia",
+      "titulo": "¡Bombarderos a la semifinal! Illapel aplastó 16 a 4 a Litoral Maitencillo y sella su boleto",
+      "bajada": "Con el triunfo de la Jornada 13, Bombarderos de Illapel llega a 15 puntos y ya no puede ser alcanzado. Kennedy Infante fue el MVP de la jornada. Pumas de Salamanca, Blessed Barber, Bravos de La Calera y Bombarderos son los cuatro semifinalistas de la Copa City 9.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-11-29",
+      "equipo": "bombarderos",
+      "portada": "assets/noticias/bombarderos-semifinal-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Era una final anticipada y Bombarderos de Illapel la jugó como tal. En el duelo directo por el último cupo a la semifinal, los de Illapel salieron a bombardear desde el primer inning y derrotaron 16 carreras por 4 a Litoral Maitencillo, en la Jornada 13 de la Copa City 9. Con el triunfo, Bombarderos sube a 15 puntos, Litoral se queda en 13 y el equipo de la Provincia del Choapa queda matemáticamente clasificado a una nueva semifinal."
+        },
+        {
+          "t": "h",
+          "x": "Kennedy Infante, el MVP"
+        },
+        {
+          "t": "p",
+          "x": "La figura de la mañana fue Kennedy Infante. El estelar jugador de Bombarderos fue nombrado el jugador más valioso de la jornada y recibió su reconocimiento al cierre del encuentro, como premio a una actuación que le abrió a su equipo las puertas de la semifinal."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/j13-bombarderos-mvp.jpg",
+          "pie": "El reconocimiento al MVP de la jornada"
+        },
+        {
+          "t": "h",
+          "x": "Las cuentas ya no fallan"
+        },
+        {
+          "t": "p",
+          "x": "Bombarderos llegó a 15 puntos y todavía le queda un juego, ante Máster Pumas. Sus perseguidores ya completaron su calendario: Litoral Maitencillo y Pandas de Quillota terminaron con 13 unidades, así que ninguno de los dos puede alcanzarlo. El cuarto boleto es verde y negro."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/j13-bombarderos-celebracion.jpg",
+          "pie": "Alegría en Bombarderos tras sellar el pase a la semifinal"
+        },
+        {
+          "t": "h",
+          "x": "El resto de la jornada"
+        },
+        {
+          "t": "p",
+          "x": "La fiesta siguió en La Ligua Park. A segunda hora, Blessed Barber, ya clasificado, enfrenta a Atléticos del Caribe, que busca cerrar su participación en la fase regular con una victoria. Y a última hora llega el plato fuerte: Bravos de La Calera contra Pumas de Salamanca, dos semifinalistas que se miden antes de la hora de la verdad."
+        },
+        {
+          "t": "h",
+          "x": "Los cuatro semifinalistas"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Pumas de Salamanca",
+            "Blessed Barber",
+            "Bravos de La Calera",
+            "Bombarderos de Illapel"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "El orden de los cruces se definirá con los resultados de los juegos pendientes."
+        },
+        {
+          "t": "h",
+          "x": "Copa de Consolación"
+        },
+        {
+          "t": "p",
+          "x": "Guaros de San Felipe, Litoral Maitencillo, Pandas de Quillota y Atléticos del Caribe disputarán la Copa de Consolación, donde también habrá un trofeo en juego."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/j13-bombarderos-festejo.jpg",
+          "pie": "Festejo verde y negro en La Ligua Park"
+        },
+        {
+          "t": "p",
+          "x": "¡Felicitaciones, Bombarderos! Illapel ya está entre los cuatro mejores de la Copa City 9."
+        }
+      ]
+    },
+    {
+      "id": "resumen-jornada-11",
+      "tipo": "juego",
+      "titulo": "Resumen de la Jornada 11: Resultados de la Jornada 11",
+      "bajada": "Blessed Barber se afianza en la cima con 21 puntos y Pandas sube al cuarto lugar. Revisa los cinco marcadores y la tabla actualizada.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-11-15",
+      "portada": "assets/noticias/resultados-jornada-11.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Así se vivió la Jornada 11 de la Copa City 9, jugada el domingo 15 de noviembre en el Estadio La Ligua Park. Este resumen reúne los titulares y resultados que acompañaron la portada de la página durante esa semana."
+        },
+        {
+          "t": "h",
+          "x": "¡Pandas gana doble!"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pandas-doble-j11-portada.jpg",
+          "pie": "Pandas de Quillota celebra con su gente en el Estadio La Ligua Park"
+        },
+        {
+          "t": "p",
+          "x": "Venció a Máster Pumas y a Atléticos del Caribe y se mete en la pelea por la semifinal. Pandas, Bombarderos y Litoral: dos jornadas para decidirlo."
+        },
+        {
+          "t": "p",
+          "x": "Lee el artículo completo en Noticias: «Pandas gana por partida doble y se mete en la pelea por la semifinal»."
+        },
+        {
+          "t": "h",
+          "x": "Jornada 11: cinco juegos este domingo"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/jornada-11-flyer.jpg",
+          "pie": "Programación de la Jornada 11 de la Copa City 9"
+        },
+        {
+          "t": "p",
+          "x": "10:00 Atléticos vs Litoral · 12:00 Bombarderos vs Los Andes · 14:00 Blessed vs Máster Pumas · 16:00 Pandas vs Atléticos · 18:00 Máster Pumas vs Pandas."
+        },
+        {
+          "t": "p",
+          "x": "Lee el artículo completo en Noticias: «Jornada 11: cinco juegos este domingo en La Ligua Park»."
+        }
+      ]
+    },
     {
       "id": "jonron-derby-10-canoneros",
       "tipo": "noticia",
