@@ -567,7 +567,7 @@ window.SITIO = {
       "id": "bombarderos-semifinal-jornada-13",
       "tipo": "noticia",
       "titulo": "¡Bombarderos a la semifinal! Illapel aplastó 16 a 4 a Litoral Maitencillo y sella su boleto",
-      "bajada": "Con el triunfo de la Jornada 13, Bombarderos de Illapel llega a 15 puntos y ya no puede ser alcanzado. Kennedy Infante fue el MVP de la jornada. Pumas de Salamanca, Blessed Barber, Bravos de La Calera y Bombarderos son los cuatro semifinalistas de la Copa City 9.",
+      "bajada": "Con el triunfo de la Jornada 13, Bombarderos de Illapel llegó a 15 puntos, quedó fuera del alcance de sus perseguidores y cerró la fase regular con 18. Kennedy Infante fue el MVP de la jornada. Pumas de Salamanca, Blessed Barber, Bravos de La Calera y Bombarderos son los cuatro semifinalistas de la Copa City 9.",
       "autor": "Migner Acosta",
       "fecha": "2026-11-29",
       "equipo": "bombarderos",
@@ -586,6 +586,10 @@ window.SITIO = {
           "x": "La figura de la mañana fue Kennedy Infante. El estelar jugador de Bombarderos fue nombrado el jugador más valioso de la jornada y recibió su reconocimiento al cierre del encuentro, como premio a una actuación que le abrió a su equipo las puertas de la semifinal."
         },
         {
+          "t": "p",
+          "x": "Infante conectó un jonrón y recibió una base por bolas. Franklin Tovar también la sacó del parque y agregó un sencillo, Roberto Cubillán pegó dos dobles y Bombarderos terminó con 14 hits. Por Litoral, los jonrones de Yosleiker Saavedra, Leandro Pérez y Junior Tolentino no alcanzaron para frenar la ofensiva de Illapel."
+        },
+        {
           "t": "img",
           "id": "assets/noticias/j13-bombarderos-mvp.jpg",
           "pie": "El reconocimiento al MVP de la jornada"
@@ -596,7 +600,7 @@ window.SITIO = {
         },
         {
           "t": "p",
-          "x": "Bombarderos llegó a 15 puntos y todavía le queda un juego, ante Máster Pumas. Sus perseguidores ya completaron su calendario: Litoral Maitencillo y Pandas de Quillota terminaron con 13 unidades, así que ninguno de los dos puede alcanzarlo. El cuarto boleto es verde y negro."
+          "x": "Con este triunfo Bombarderos llegó a 15 puntos, y más tarde sumó tres más al ganar por forfait su último juego, ante Máster Pumas, para cerrar la fase regular con 18 unidades. Sus perseguidores, Litoral Maitencillo y Pandas de Quillota, terminaron con 13, así que ninguno de los dos podía alcanzarlo. El cuarto boleto es verde y negro."
         },
         {
           "t": "img",
@@ -609,7 +613,7 @@ window.SITIO = {
         },
         {
           "t": "p",
-          "x": "La fiesta siguió en La Ligua Park. A segunda hora, Blessed Barber, ya clasificado, enfrenta a Atléticos del Caribe, que busca cerrar su participación en la fase regular con una victoria. Y a última hora llega el plato fuerte: Bravos de La Calera contra Pumas de Salamanca, dos semifinalistas que se miden antes de la hora de la verdad."
+          "x": "La fiesta siguió en La Ligua Park. A segunda hora, Blessed Barber, ya clasificado, venció 8 a 4 a Atléticos del Caribe y cerró la fase regular como líder, con 24 puntos. Abraham Azuaje se fue de 4-3 y Ángel Azuaje pegó dos dobles; por Atléticos, Wilson Terán y Ely Monjes sumaron dos hits cada uno y Jesús Ocanto conectó un triple. Los otros dos juegos de la jornada se resolvieron por forfait: Bombarderos de Illapel le ganó 7 a 0 a Máster Pumas, y Bravos de La Calera, 7 a 0 a Pumas de Salamanca."
         },
         {
           "t": "h",
@@ -618,15 +622,15 @@ window.SITIO = {
         {
           "t": "lista",
           "items": [
-            "Pumas de Salamanca",
-            "Blessed Barber",
-            "Bravos de La Calera",
-            "Bombarderos de Illapel"
+            "1. Blessed Barber · 24 puntos",
+            "2. Pumas de Salamanca · 21 puntos",
+            "3. Bravos de La Calera · 18 puntos",
+            "4. Bombarderos de Illapel · 18 puntos"
           ]
         },
         {
           "t": "p",
-          "x": "El orden de los cruces se definirá con los resultados de los juegos pendientes."
+          "x": "Con los 45 juegos de la fase regular completos, la tabla quedó cerrada. Bravos y Bombarderos empataron en puntos y en porcentaje de victorias, y Bravos se quedó con el tercer lugar por su mejor relación de carreras anotadas y recibidas. La directiva dará a conocer los cruces y la programación de las semifinales."
         },
         {
           "t": "h",
