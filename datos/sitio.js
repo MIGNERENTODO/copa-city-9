@@ -381,6 +381,7 @@ window.SITIO = {
     jornada: "Jornada 13",
     fecha: "2026-11-29",
     slides: [
+      {"tag": "Semifinales · 6 de diciembre", "img": "assets/noticias/semifinales-portada.jpg", "pos": "center center", "alt": "Jugadores de Blessed Barber's, Bombarderos de Illapel, Pumas de Salamanca y Bravos de La Calera, los cuatro semifinalistas de la Copa City 9", "titulo": "¡Llegó la hora de la verdad!", "bajada": "Blessed Barber's vs. Bombarderos y Pumas vs. Bravos: las semifinales se juegan el domingo 6 de diciembre en La Ligua Park. Además, la Copa de Consolación.", "corto": "Semifinales: así quedan los cruces", "link": "#articulo-semifinales-copa-city-9-6-diciembre"},
       {"tag": "Jornada 13 · Semifinal", "img": "assets/noticias/bombarderos-semifinal-portada.jpg", "pos": "88% 40%", "alt": "Bombarderos de Illapel celebra su pase a la semifinal de la Copa City 9", "titulo": "¡Bombarderos a la semifinal!", "bajada": "Illapel venció 16 a 4 a Litoral Maitencillo y completa el cuadro: Pumas, Blessed Barber, Bravos y Bombarderos van por la Copa City 9.", "corto": "Bombarderos a la semifinal", "link": "#articulo-bombarderos-semifinal-jornada-13"},
       {"tag": "Evento especial · 13 de diciembre", "img": "assets/noticias/jonron-derby-portada.jpg", "pos": "left center", "alt": "Los 10 cañoneros del Jonrón Derby de la Copa City 9", "titulo": "Jonrón Derby: los 10 cañoneros", "bajada": "José Rojas, Carlos Gabriel, Cristian Toro, Maikol Matheus y Carlos Javier encabezan la lista. El duelo de cuadrangulares será el domingo 13 de diciembre.", "corto": "Jonrón Derby: los 10 elegidos", "link": "#articulo-jonron-derby-10-canoneros"},
       {"tag": "Juego de Estrellas · 13 de diciembre", "img": "assets/noticias/juego-estrellas-portada.jpg", "pos": "center center", "alt": "Juego de Estrellas de la Copa City 9: Cordilleranos contra Costaneros", "titulo": "Cordilleranos vs. Costaneros", "bajada": "La cordillera y la costa se miden en el Juego de Estrellas. Conoce a los 14 elegidos de cada selección.", "corto": "Juego de Estrellas: los 28 elegidos", "link": "#articulo-juego-estrellas-cordilleranos-costaneros"},
@@ -563,6 +564,168 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "semifinales-copa-city-9-6-diciembre",
+      "tipo": "noticia",
+      "titulo": "¡Llegó la hora de la verdad! Así se juegan las semifinales de la Copa City 9",
+      "bajada": "Blessed Barber's contra Bombarderos de Illapel y Pumas de Salamanca contra Bravos de La Calera: el domingo 6 de diciembre, en el Estadio La Ligua Park, se conocen los finalistas. La Copa de Consolación también entra en escena.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-11-29",
+      "portada": "assets/noticias/semifinales-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Trece jornadas, 45 juegos y una tabla que se decidió hasta el último domingo. La fase regular de la Copa City 9 bajó el telón y dejó a los cuatro mejores frente a frente. El domingo 6 de diciembre, el Estadio La Ligua Park recibirá las semifinales: una jornada para comerse las uñas, en la que el ganador sigue soñando con levantar la copa y el que cae se despide."
+        },
+        {
+          "t": "h",
+          "x": "Así terminó la fase regular"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "1. Blessed Barber's · 24 puntos (8-1)",
+            "2. Pumas de Salamanca · 21 puntos (7-2)",
+            "3. Bravos de La Calera · 18 puntos (6-3)",
+            "4. Bombarderos de Illapel · 18 puntos (6-3)",
+            "5. Pandas de Quillota · 13 puntos",
+            "6. Litoral Maitencillo · 13 puntos",
+            "7. Guaros de San Felipe · 9 puntos",
+            "8. Atléticos del Caribe · 9 puntos"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "La Calera y Illapel terminaron igualados en puntos y en porcentaje de victorias. La relación de carreras anotadas y recibidas le entregó el tercer puesto a los Bravos. Con la tabla cerrada, los cruces quedaron así: el primero contra el cuarto y el segundo contra el tercero."
+        },
+        {
+          "t": "h",
+          "x": "Semifinal 1: Blessed Barber's vs. Bombarderos de Illapel"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/semis-blessed-reconocimiento.jpg",
+          "pie": "Blessed Barber's cerró la fase regular como líder, con 24 puntos"
+        },
+        {
+          "t": "p",
+          "x": "El líder contra el equipo más encendido del momento. Blessed Barber's terminó primero con ocho triunfos en nueve salidas y llega con siete victorias seguidas: su única caída fue en la segunda fecha. Tiene la pólvora de Maikol Matheus, uno de los cinco bateadores con cinco cuadrangulares, los 14 hits de Ángel Azuaje y la constancia de Wilmer Urbina y Hender Huz."
+        },
+        {
+          "t": "p",
+          "x": "Enfrente estará un Bombarderos que arrancó el torneo con una sola victoria en sus primeros cuatro juegos y que respondió con carácter: cerró con cinco triunfos al hilo, incluida la paliza de 16 a 4 sobre Litoral Maitencillo que le dio el boleto. Roberto Cubillán, que batea para .650 y tiene uno de los mejores OPS de la Copa, y Kennedy Infante, MVP de la Jornada 13, encabezan la artillería de Illapel."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/semis-bombarderos-reconocimiento.jpg",
+          "pie": "Bombarderos de Illapel llega a la semifinal con cinco triunfos seguidos"
+        },
+        {
+          "t": "p",
+          "x": "El único antecedente favorece a los morados: el 4 de octubre, Blessed se impuso 17 a 9. Pero en semifinales la historia se escribe de nuevo."
+        },
+        {
+          "t": "h",
+          "x": "Semifinal 2: Pumas de Salamanca vs. Bravos de La Calera"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/semis-pumas-dugout.jpg",
+          "pie": "Pumas de Salamanca terminó segundo, con la ofensiva más productiva del torneo"
+        },
+      {"t": "img", "id": "assets/noticias/semis-pumas-defensa.jpg", "pie": "Pumas de Salamanca, firme en la defensa del plato"},
+        {
+          "t": "p",
+          "x": "Duelo de artillería pesada. Pumas de Salamanca, segundo con 21 puntos, tiene la ofensiva más productiva del campeonato: 113 carreras anotadas y el mejor promedio colectivo. Maldoni Rebollo es el líder de average con .769, Cristian Toro suma cinco jonrones y Julio Parra aporta cuatro vuelacercas y 11 impulsadas."
+        },
+        {
+          "t": "p",
+          "x": "Bravos de La Calera responde con 107 carreras, el récord de 25 en un solo juego y dos de los cinco cañoneros del torneo: Carlos Javier, líder de impulsadas con 17, y Carlos Gabriel, ambos con cinco cuadrangulares. En la fase regular nunca se midieron en el terreno, porque su compromiso del 29 de noviembre se resolvió por forfait a favor de La Calera. El 6 de diciembre se verán las caras de verdad por primera vez."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/semis-bravos-celebra.jpg",
+          "pie": "Bravos de La Calera celebra en el Estadio La Ligua Park"
+        },
+        {
+          "t": "h",
+          "x": "Copa de Consolación: también hay trofeo en juego"
+        },
+        {
+          "t": "p",
+          "x": "Del quinto al octavo lugar, cuatro clubes pelearán por la Copa de Consolación. Pandas de Quillota (5.º, 13 puntos) se mide con Atléticos del Caribe (8.º, 9 puntos), en la revancha de aquel 13 a 11 que ganaron los de Quillota el 15 de noviembre. José Rojas, dueño de cinco jonrones, y Alfonso Burgos, líder de hits con 17, son las cartas de Pandas; Wilson Terán, segundo en hits con 15, es la amenaza de Atléticos."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/semis-pandas-fiesta.jpg",
+          "pie": "La alegría de Pandas de Quillota, quinto de la tabla"
+        },
+        {
+          "t": "p",
+          "x": "En el otro cruce, Litoral Maitencillo (6.º, 13 puntos) enfrenta a Guaros de San Felipe (7.º, 9 puntos). En la fase regular, los del litoral ganaron 13 a 10. Yosleiker Saavedra, con el mejor OPS de la Copa, lidera a Maitencillo, mientras que Guaros confía en Juan Romero, tercero en impulsadas con 12."
+        },
+      {"t": "img", "id": "assets/noticias/semis-atleticos.jpg", "pie": "Atléticos del Caribe va por la revancha en la Copa de Consolación"},
+        {
+          "t": "h",
+          "x": "Nuestros pronósticos"
+        },
+        {
+          "t": "p",
+          "x": "Con todo el respeto por los ocho equipos, nos la jugamos:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Blessed Barber's 9, Bombarderos 7. La regularidad del líder pesa, pero Illapel llega con la moral por las nubes y no será un trámite.",
+            "Pumas de Salamanca vs. Bravos de La Calera: pronóstico reservado. Es el cruce más parejo de la jornada y apostamos a que se define en el último inning, por una carrera.",
+            "Pandas 12, Atléticos 9. Quillota tiene más poder en el lineup.",
+            "Guaros 11, Litoral 10. El campeón saca la casta y se toma revancha."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Los pronósticos valen hasta el primer lanzamiento: en el diamante, la última palabra la tienen los bates."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/semis-blessed-al-bate.jpg",
+          "pie": "Cada turno cuenta: Blessed Barber's al bate en La Ligua Park"
+        },
+        {
+          "t": "h",
+          "x": "Una producción que crece cada domingo"
+        },
+        {
+          "t": "p",
+          "x": "Detrás de cada jornada hay un equipo trabajando. La directiva de la Copa City 9, integrada por Migner Acosta (presidente), Yosguar García (tesorero), Pedro Rojas (secretario) y Wilson Terán (director), produce el torneo de principio a fin: la programación, las estadísticas de cada turno, los reconocimientos a los mejores de cada fecha, las transmisiones en vivo por YouTube e Instagram y esta página web, donde los fanáticos siguen los resultados, votan por el MVP del público y forman parte del programa de Fanáticos."
+        },
+      {"t": "h", "x": "Un presidente que se pone la camiseta"},
+      {"t": "img", "id": "assets/noticias/semis-migner-reconocimiento.jpg", "pie": "Migner Acosta, presidente de la Liga de La Ligua, entrega el reconocimiento al jugador destacado del juego Guaros de San Felipe vs. Blessed Barber's"},
+      {"t": "p", "x": "Al frente de este proyecto está Migner Acosta Yánez, presidente de la Liga de La Ligua. Cuando la directiva tomó el torneo, eran cinco equipos; hoy la Copa de las 9 ciudades reúne a diez clubes y se ha convertido en la gran fiesta del softbol de la zona centro. Migner está en todas: entrega los reconocimientos con el micrófono en la mano, empuja las transmisiones y las estadísticas de cada domingo y, cuando el calendario se lo permite, también toma el bate con el número 37 de Pumas de Salamanca."},
+      {"t": "img", "id": "assets/noticias/semis-migner-al-bate.jpg", "pie": "Migner Acosta, con el 37 de Pumas de Salamanca, listo para su turno"},
+      {"t": "img", "id": "assets/noticias/semis-pumas-plato.jpg", "pie": "En el plato, la intensidad de cada domingo en La Ligua Park"},
+      {"t": "p", "x": "Y como la Copa City 9 también es alegría, el presidente se animó a ponerle color a una de las jornadas: llegó a La Ligua Park vestido de jeque, con túnica blanca, turbante y cadena dorada, y se robó las sonrisas de jugadores y fanáticos. Así se vive esta Copa: con seriedad dentro del diamante y con buen humor fuera de él."},
+      {"t": "img", "id": "assets/noticias/semis-migner-jeque.jpg", "pie": "El presidente, vestido de jeque, le puso humor a la jornada"},
+      {"t": "img", "id": "assets/noticias/semis-migner-saludo.jpg", "pie": "Cercanía con los equipos: el saludo del jeque a la gente de Pumas"},
+        {
+          "t": "img",
+          "id": "assets/noticias/semis-oracion.jpg",
+          "pie": "La Copa City 9 también es hermandad: un momento de oración en el diamante"
+        },
+        {
+          "t": "p",
+          "x": "La Copa City 9 es un proyecto que nació con cinco equipos y hoy reúne a diez clubes de la zona centro. Se hace por pasión al deporte y por la integración de locales y extranjeros, y lo mejor está por venir: el 13 de diciembre llegan el Jonrón Derby y el Juego de Estrellas, y la segunda edición ya se prepara, con nuevos equipos tocando la puerta."
+        },
+        {
+          "t": "h",
+          "x": "Te esperamos"
+        },
+        {
+          "t": "p",
+          "x": "Sigue todo en copa-city-9.vercel.app: resultados, tabla de posiciones, estadísticas de cada jugador, noticias y votaciones. Y si puedes, acompáñanos el domingo 6 de diciembre en el Estadio La Ligua Park, porque las tribunas también juegan. Transmisión en vivo por YouTube e Instagram: @ligadesoftbol_laligua y @mignerentodo."
+        }
+      ]
+    },
     {
       "id": "bombarderos-semifinal-jornada-13",
       "tipo": "noticia",
