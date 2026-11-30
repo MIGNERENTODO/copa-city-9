@@ -19,7 +19,7 @@ window.SITIO = {
     temporada: "2026",
     sede: "Estadio La Ligua Park",   /* sede única de todos los juegos */
     resumen: "10 equipos, 9 ciudades y 3,5 meses de competencia en el Estadio La Ligua Park. Juegos a 7 innings, transmitidos en vivo por YouTube e Instagram.",
-    minimos: { vb: 18, il: "3.0" }   /* mínimos para líderes de AVG/OPS y EFE/WHIP */
+    minimos: { vb: 22, il: "3.0" }   /* mínimos para líderes de AVG/OPS y EFE/WHIP */
   },
 
   redes: {
@@ -644,7 +644,7 @@ window.SITIO = {
         },
         {
           "t": "p",
-          "x": "En Pumas, la consistencia la pone Maldoni Rebollo, líder de average del torneo con .769. Cristian Toro aporta cinco cuadrangulares, Julio Parra suma cuatro jonrones y 11 impulsadas, y Daniel Romero batea .579 con 9 remolcadas. En Bravos, la artillería es de temer: Carlos Javier es el líder de carreras impulsadas de la Copa con 17 y tiene cinco vuelacercas, Carlos Gabriel batea .448 con cinco jonrones y 13 impulsadas, y Jhon Aljuria promedia .636."
+          "x": "En Pumas, la consistencia la pone Maldoni Rebollo, que batea .769 en sus turnos. Cristian Toro aporta cinco cuadrangulares, Julio Parra suma cuatro jonrones y 11 impulsadas, y Daniel Romero batea .579 con 9 remolcadas. En Bravos, la artillería es de temer: Carlos Javier es el líder de carreras impulsadas de la Copa con 17 y tiene cinco vuelacercas, Carlos Gabriel batea .448 con cinco jonrones y 13 impulsadas, y Jhon Aljuria promedia .636."
         },
         {
           "t": "p",
@@ -703,7 +703,7 @@ window.SITIO = {
         },
         {
           "t": "p",
-          "x": "Litoral Maitencillo llega como sexto con 13 puntos y con la ventaja del antecedente: el 11 de octubre le ganó 13 a 10 a Guaros. Yosleiker Saavedra es su gran figura, con .667 de average, el segundo mejor promedio de la Copa. Después de quedarse a las puertas del Campeonato, los de Maitencillo quieren desquitarse con un trofeo."
+          "x": "Litoral Maitencillo llega como sexto con 13 puntos y con la ventaja del antecedente: el 11 de octubre le ganó 13 a 10 a Guaros. Yosleiker Saavedra es su gran figura: batea por encima de .700 en sus turnos. Después de quedarse a las puertas del Campeonato, los de Maitencillo quieren desquitarse con un trofeo."
         },
         {
           "t": "h",
@@ -813,7 +813,7 @@ window.SITIO = {
       {"t": "img", "id": "assets/noticias/semis-pumas-defensa.jpg", "pie": "Pumas de Salamanca, firme en la defensa del plato"},
         {
           "t": "p",
-          "x": "Duelo de artillería pesada. Pumas de Salamanca, segundo con 21 puntos, tiene la ofensiva más productiva del campeonato: 113 carreras anotadas y el mejor promedio colectivo. Maldoni Rebollo es el líder de average con .769, Cristian Toro suma cinco jonrones y Julio Parra aporta cuatro vuelacercas y 11 impulsadas."
+          "x": "Duelo de artillería pesada. Pumas de Salamanca, segundo con 21 puntos, tiene la ofensiva más productiva del campeonato: 113 carreras anotadas y el mejor promedio colectivo. Maldoni Rebollo batea .769, Cristian Toro suma cinco jonrones y Julio Parra aporta cuatro vuelacercas y 11 impulsadas."
         },
         {
           "t": "p",
@@ -839,7 +839,7 @@ window.SITIO = {
         },
         {
           "t": "p",
-          "x": "En el otro cruce, Litoral Maitencillo (6.º, 13 puntos) enfrenta a Guaros de San Felipe (7.º, 9 puntos). En la fase regular, los del litoral ganaron 13 a 10. Yosleiker Saavedra, con el mejor OPS de la Copa, lidera a Maitencillo, mientras que Guaros confía en Juan Romero, tercero en impulsadas con 12."
+          "x": "En el otro cruce, Litoral Maitencillo (6.º, 13 puntos) enfrenta a Guaros de San Felipe (7.º, 9 puntos). En la fase regular, los del litoral ganaron 13 a 10. Yosleiker Saavedra, que batea por encima de .700, lidera a Maitencillo, mientras que Guaros confía en Juan Romero, tercero en impulsadas con 12."
         },
       {"t": "img", "id": "assets/noticias/semis-atleticos.jpg", "pie": "Atléticos del Caribe va por la revancha en la Copa de Consolación"},
         {
