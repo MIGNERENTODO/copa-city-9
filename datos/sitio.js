@@ -381,6 +381,7 @@ window.SITIO = {
     jornada: "Jornada 13",
     fecha: "2026-11-29",
     slides: [
+      {"tag": "Semifinales · Domingo 6 de diciembre", "img": "assets/noticias/sf-6dic-guia-portada.jpg", "pos": "8% 50%", "alt": "Programa de las semifinales de la Copa City 9 del domingo 6 de diciembre", "titulo": "6 de diciembre: la guía de las semifinales", "bajada": "10:00 Pumas vs. Bravos · 12:00 Bombarderos vs. Blessed · 2:00 PM Pandas vs. Atléticos · 4:00 PM Guaros vs. Litoral.", "corto": "Guía de las semifinales del 6 de diciembre", "link": "#articulo-sf-6-diciembre-guia-jornada"},
       {"tag": "Semifinales · 6 de diciembre", "img": "assets/noticias/semifinales-portada.jpg", "pos": "center center", "alt": "Jugadores de Blessed Barber's, Bombarderos de Illapel, Pumas de Salamanca y Bravos de La Calera, los cuatro semifinalistas de la Copa City 9", "titulo": "¡Llegó la hora de la verdad!", "bajada": "Blessed Barber's vs. Bombarderos y Pumas vs. Bravos: las semifinales se juegan el domingo 6 de diciembre en La Ligua Park. Además, la Copa de Consolación.", "corto": "Semifinales: así quedan los cruces", "link": "#articulo-semifinales-copa-city-9-6-diciembre"},
       {"tag": "Jornada 13 · Semifinal", "img": "assets/noticias/bombarderos-semifinal-portada.jpg", "pos": "88% 40%", "alt": "Bombarderos de Illapel celebra su pase a la semifinal de la Copa City 9", "titulo": "¡Bombarderos a la semifinal!", "bajada": "Illapel venció 16 a 4 a Litoral Maitencillo y completa el cuadro: Pumas, Blessed Barber, Bravos y Bombarderos van por la Copa City 9.", "corto": "Bombarderos a la semifinal", "link": "#articulo-bombarderos-semifinal-jornada-13"},
       {"tag": "Evento especial · 13 de diciembre", "img": "assets/noticias/jonron-derby-portada.jpg", "pos": "left center", "alt": "Los 10 cañoneros del Jonrón Derby de la Copa City 9", "titulo": "Jonrón Derby: los 10 cañoneros", "bajada": "José Rojas, Carlos Gabriel, Cristian Toro, Maikol Matheus y Carlos Javier encabezan la lista. El duelo de cuadrangulares será el domingo 13 de diciembre.", "corto": "Jonrón Derby: los 10 elegidos", "link": "#articulo-jonron-derby-10-canoneros"},
@@ -565,6 +566,182 @@ window.SITIO = {
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
     {
+      "id": "sf-6-diciembre-guia-jornada",
+      "tipo": "noticia",
+      "titulo": "Domingo 6 de diciembre: horarios, cruces y todo lo que hay que saber de las semifinales de la Copa City 9",
+      "bajada": "Cuatro juegos, dos copas y una sola oportunidad. Pumas vs. Bravos abre a las 10:00 AM, Bombarderos vs. Blessed Barber sigue al mediodía, y la Copa de Consolación cierra la tarde con Pandas vs. Atléticos y Guaros vs. Litoral. Esta es la guía completa de la jornada.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-11-30",
+      "portada": "assets/noticias/sf-6dic-guia-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Se acabaron los cálculos. Después de 45 juegos de fase regular, la Copa City 9 entra en su recta decisiva. El domingo 6 de diciembre, el Estadio La Ligua Park será el escenario de una jornada maratónica: cuatro juegos de semifinales, dos por el Campeonato y dos por la Copa de Consolación, desde las 10 de la mañana hasta la tarde. Ocho equipos, dos trofeos en disputa y una sola regla: el que gana sigue, el que pierde se despide."
+        },
+        {
+          "t": "p",
+          "x": "Aquí está todo lo que hay que saber para vivir la jornada: horarios, cruces, cómo llega cada equipo, los antecedentes, las figuras a seguir y cómo verla en vivo."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/sf-6dic-flyer-general.jpg",
+          "pie": "El programa completo del domingo 6 de diciembre en el Estadio La Ligua Park"
+        },
+        {
+          "t": "h",
+          "x": "El programa del domingo"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "10:00 AM · Juego 1 · Campeonato: Pumas de Salamanca vs. Bravos de La Calera",
+            "12:00 M · Juego 2 · Campeonato: Bombarderos de Illapel vs. Blessed Barber",
+            "2:00 PM · Juego 3 · Copa de Consolación: Pandas de Quillota vs. Atléticos del Caribe",
+            "4:00 PM · Juego 4 · Copa de Consolación: Guaros de San Felipe vs. Litoral Maitencillo"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Los ganadores de los juegos 1 y 2 avanzan a la gran final del Campeonato. Los ganadores de los juegos 3 y 4 se medirán por la Copa de Consolación. La directiva informará próximamente la fecha de ambas finales."
+        },
+        {
+          "t": "h",
+          "x": "Así terminó la fase regular"
+        },
+        {
+          "t": "p",
+          "x": "La tabla se definió hasta el último domingo. Bravos de La Calera y Bombarderos de Illapel terminaron igualados en puntos y en porcentaje de victorias, y la relación de carreras anotadas y recibidas le dio el tercer lugar a La Calera. Con eso, los cruces del Campeonato quedaron armados como manda la tabla: el segundo contra el tercero y el primero contra el cuarto. Del quinto al octavo lugar, los equipos pasan a la Copa de Consolación."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "1. Blessed Barber · 24 puntos (8-1)",
+            "2. Pumas de Salamanca · 21 puntos (7-2)",
+            "3. Bravos de La Calera · 18 puntos (6-3)",
+            "4. Bombarderos de Illapel · 18 puntos (6-3)",
+            "5. Pandas de Quillota · 13 puntos (4-4-1)",
+            "6. Litoral Maitencillo · 13 puntos (4-4-1)",
+            "7. Guaros de San Felipe · 9 puntos (3-6)",
+            "8. Atléticos del Caribe · 9 puntos (3-6)"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Los Andes (6 puntos) y Máster Pumas (3 puntos) cerraron su participación en la fase regular. A ambos, gracias por darle vida al torneo cada domingo."
+        },
+        {
+          "t": "h",
+          "x": "Juego 1 · 10:00 AM: Pumas de Salamanca vs. Bravos de La Calera"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/sf-6dic-juego1-pumas-bravos.jpg",
+          "pie": "Juego 1: Pumas de Salamanca contra Bravos de La Calera, a las 10:00 AM"
+        },
+        {
+          "t": "p",
+          "x": "La jornada arranca con el cruce más parejo de todos. Pumas de Salamanca terminó segundo con 21 puntos y tiene la ofensiva más productiva del torneo: 113 carreras anotadas en nueve juegos. Bravos de La Calera fue tercero con 18 puntos y 107 carreras a favor. Y hay un dato que lo dice todo: los dos equipos recibieron exactamente 66 carreras en la fase regular. Poder contra poder, con la misma solidez atrás."
+        },
+        {
+          "t": "p",
+          "x": "En Pumas, la consistencia la pone Maldoni Rebollo, líder de average del torneo con .769. Cristian Toro aporta cinco cuadrangulares, Julio Parra suma cuatro jonrones y 11 impulsadas, y Daniel Romero batea .579 con 9 remolcadas. En Bravos, la artillería es de temer: Carlos Javier es el líder de carreras impulsadas de la Copa con 17 y tiene cinco vuelacercas, Carlos Gabriel batea .448 con cinco jonrones y 13 impulsadas, y Jhon Aljuria promedia .636."
+        },
+        {
+          "t": "p",
+          "x": "El antecedente no sirve de mucho: su único compromiso de la fase regular, el 29 de noviembre, se resolvió por forfait a favor de La Calera. Es decir, el domingo será la primera vez que se vean las caras de verdad en el terreno. Pumas llega con hambre de revancha y Bravos, con dos triunfos seguidos y la confianza en alza."
+        },
+        {
+          "t": "h",
+          "x": "Juego 2 · 12:00 M: Bombarderos de Illapel vs. Blessed Barber"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/sf-6dic-juego2-bombarderos-blessed.jpg",
+          "pie": "Juego 2: Bombarderos de Illapel contra Blessed Barber, a las 12:00 M"
+        },
+        {
+          "t": "p",
+          "x": "Al mediodía, el líder contra el equipo más encendido. Blessed Barber cerró la fase regular en lo más alto con 24 puntos, ocho triunfos en nueve salidas y seis victorias seguidas. Además de batear, sabe defender: con 63 carreras recibidas, es el equipo al que menos le anotaron en todo el torneo. Su principal amenaza es Maikol Matheus, uno de los cinco bateadores con cinco cuadrangulares, con 11 impulsadas, y Ángel Azuaje, con 14 hits, es el motor del lineup."
+        },
+        {
+          "t": "p",
+          "x": "Bombarderos de Illapel es la historia de la remontada. Empezó la Copa con una sola victoria en sus primeros cuatro juegos y respondió con cinco triunfos al hilo, el último de ellos un 16 a 4 sobre Litoral Maitencillo que le dio el boleto. Sergio González batea .500 con 13 hits, el cátcher Roberto Cubillán aporta poder en el medio del lineup y Kennedy Infante viene de ser el MVP de la Jornada 13."
+        },
+        {
+          "t": "p",
+          "x": "El único antecedente favorece a los morados: el 4 de octubre, Blessed Barber se impuso 17 a 9. Pero aquel Bombarderos no es el de hoy, y en una semifinal todo vuelve a cero."
+        },
+        {
+          "t": "h",
+          "x": "Juego 3 · 2:00 PM: Pandas de Quillota vs. Atléticos del Caribe"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/sf-6dic-juego3-pandas-atleticos.jpg",
+          "pie": "Juego 3: Pandas de Quillota contra Atléticos del Caribe, a las 2:00 PM"
+        },
+        {
+          "t": "p",
+          "x": "La tarde abre la Copa de Consolación con una revancha. El 15 de noviembre, Pandas de Quillota le ganó 13 a 11 a Atléticos del Caribe en un duelo de ida y vuelta, el mismo día en que los de Quillota sumaron dos triunfos. Pandas terminó quinto con 13 puntos y Atléticos fue octavo con 9, pero en un solo juego la tabla pesa poco."
+        },
+        {
+          "t": "p",
+          "x": "Pandas tiene al líder de hits del torneo, Alfonso Burgos, con 17 imparables, .567 de average y 11 impulsadas, además del poder de José Rojas, otro de los dueños de cinco cuadrangulares, y los 14 hits de Edwin Romero. Atléticos responde con Wilson Terán, segundo en hits de la Copa con 15 y .536 de promedio, y con Pedro Rojas, que suma 13 imparables. Los de La Ligua juegan en casa y querrán cerrar la temporada con alegría ante su gente."
+        },
+        {
+          "t": "h",
+          "x": "Juego 4 · 4:00 PM: Guaros de San Felipe vs. Litoral Maitencillo"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/sf-6dic-juego4-guaros-litoral.jpg",
+          "pie": "Juego 4: Guaros de San Felipe contra Litoral Maitencillo, a las 4:00 PM"
+        },
+        {
+          "t": "p",
+          "x": "La jornada se cierra con un duelo que promete carreras. Guaros de San Felipe terminó séptimo, pero ojo con su bate: con 112 carreras anotadas, es la segunda ofensiva más productiva de toda la Copa, solo detrás de Pumas. Juan Romero lidera con cuatro jonrones y 12 impulsadas, el tercero en remolcadas del torneo, y Willer Ochoa suma 10."
+        },
+        {
+          "t": "p",
+          "x": "Litoral Maitencillo llega como sexto con 13 puntos y con la ventaja del antecedente: el 11 de octubre le ganó 13 a 10 a Guaros. Yosleiker Saavedra es su gran figura, con .667 de average, el segundo mejor promedio de la Copa. Después de quedarse a las puertas del Campeonato, los de Maitencillo quieren desquitarse con un trofeo."
+        },
+        {
+          "t": "h",
+          "x": "Lo que hay en juego"
+        },
+        {
+          "t": "p",
+          "x": "En el Campeonato, los dos ganadores irán por el título de la primera edición de la Copa City 9, la Copa de las 9 ciudades. En la Consolación también se juega por un trofeo, y para cuatro equipos que pelearon hasta el final es la oportunidad de cerrar la temporada en lo alto. Cada juego es a siete innings y a partido único: no hay mañana para el que pierda."
+        },
+        {
+          "t": "h",
+          "x": "Cómo vivir la jornada"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Lugar: Estadio La Ligua Park.",
+            "Primer lanzamiento: 10:00 AM; el último juego comienza a las 4:00 PM.",
+            "Transmisión en vivo por YouTube e Instagram: @ligadelaligua y @mignerentodo.",
+            "Resultados, tabla y estadísticas, al momento en copa-city-9.vercel.app.",
+            "Si tienes tu carnet de Fanático de la Copa City 9, llévalo: en cada jornada hay premios sorpresa para los fanáticos con carnet."
+          ]
+        },
+        {
+          "t": "h",
+          "x": "Y después, la fiesta"
+        },
+        {
+          "t": "p",
+          "x": "La temporada no termina con las semifinales. El domingo 13 de diciembre, La Ligua Park recibirá el primer Jonrón Derby de la Copa City 9 y el Juego de Estrellas entre Cordilleranos y Costaneros, con los mejores peloteros del torneo en un mismo diamante. Y la segunda edición ya se prepara, con nuevos equipos tocando la puerta."
+        },
+        {
+          "t": "p",
+          "x": "Ocho equipos, cuatro juegos y dos copas. El domingo 6 de diciembre se escribe el capítulo más emocionante de la Copa City 9. Te esperamos en La Ligua Park, porque las tribunas también juegan."
+        }
+      ]
+    },
+    {
       "id": "semifinales-copa-city-9-6-diciembre",
       "tipo": "noticia",
       "titulo": "¡Llegó la hora de la verdad! Así se juegan las semifinales de la Copa City 9",
@@ -600,7 +777,7 @@ window.SITIO = {
         },
         {
           "t": "h",
-          "x": "Semifinal 1: Blessed Barber's vs. Bombarderos de Illapel"
+          "x": "Juego 2 · 12:00 M: Blessed Barber's vs. Bombarderos de Illapel"
         },
         {
           "t": "img",
@@ -626,7 +803,7 @@ window.SITIO = {
         },
         {
           "t": "h",
-          "x": "Semifinal 2: Pumas de Salamanca vs. Bravos de La Calera"
+          "x": "Juego 1 · 10:00 AM: Pumas de Salamanca vs. Bravos de La Calera"
         },
         {
           "t": "img",
