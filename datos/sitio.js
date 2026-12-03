@@ -381,6 +381,7 @@ window.SITIO = {
     jornada: "Jornada 13",
     fecha: "2026-11-29",
     slides: [
+      {"tag": "Segunda edición · Inscripciones abiertas", "img": "assets/noticias/ed2-panorama-portada.jpg", "pos": "20% 50%", "alt": "Equipos candidatos a la segunda edición de la Copa City 9", "titulo": "¿Quién se anota?", "bajada": "Ocho clubes en la lista preliminar y cuatro tocando la puerta. La segunda edición arranca el 10 de enero. Inscripciones: +56 9 7554 3196.", "corto": "Segunda edición: ¿quién se anota?", "link": "#articulo-ed2-panorama-quien-se-anota"},
       {"tag": "Semifinales · Domingo 6 de diciembre", "img": "assets/noticias/sf-6dic-guia-portada.jpg", "pos": "8% 50%", "alt": "Programa de las semifinales de la Copa City 9 del domingo 6 de diciembre", "titulo": "6 de diciembre: la guía de las semifinales", "bajada": "10:00 Pumas vs. Bravos · 12:00 Bombarderos vs. Blessed · 2:00 PM Pandas vs. Atléticos · 4:00 PM Guaros vs. Litoral.", "corto": "Guía de las semifinales del 6 de diciembre", "link": "#articulo-sf-6-diciembre-guia-jornada"},
       {"tag": "Semifinales · 6 de diciembre", "img": "assets/noticias/semifinales-portada.jpg", "pos": "center center", "alt": "Jugadores de Blessed Barber's, Bombarderos de Illapel, Pumas de Salamanca y Bravos de La Calera, los cuatro semifinalistas de la Copa City 9", "titulo": "¡Llegó la hora de la verdad!", "bajada": "Blessed Barber's vs. Bombarderos y Pumas vs. Bravos: las semifinales se juegan el domingo 6 de diciembre en La Ligua Park. Además, la Copa de Consolación.", "corto": "Semifinales: así quedan los cruces", "link": "#articulo-semifinales-copa-city-9-6-diciembre"},
       {"tag": "Jornada 13 · Semifinal", "img": "assets/noticias/bombarderos-semifinal-portada.jpg", "pos": "88% 40%", "alt": "Bombarderos de Illapel celebra su pase a la semifinal de la Copa City 9", "titulo": "¡Bombarderos a la semifinal!", "bajada": "Illapel venció 16 a 4 a Litoral Maitencillo y completa el cuadro: Pumas, Blessed Barber, Bravos y Bombarderos van por la Copa City 9.", "corto": "Bombarderos a la semifinal", "link": "#articulo-bombarderos-semifinal-jornada-13"},
@@ -565,6 +566,118 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "ed2-panorama-quien-se-anota",
+      "tipo": "noticia",
+      "titulo": "¿Quién se anota? Así se arma la segunda edición de la Copa City 9",
+      "bajada": "Ocho clubes ya figuran en la lista preliminar, otros se reestructuran, Atléticos del Caribe se niega a bajar los brazos y cuatro nuevos nombres preguntan por un cupo. La \"Copa de las 9 ciudades\" vuelve el domingo 10 de enero, y todavía hay espacio para quien quiera vivirla.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-03",
+      "portada": "assets/noticias/ed2-panorama-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "La primera edición todavía no termina y la segunda ya está en marcha. Mientras las semifinales definen al primer campeón de la Copa City 9, en la directiva de la Liga de La Ligua suena el teléfono: clubes que quieren volver, otros que se reorganizan y nuevos nombres que preguntan cómo sumarse. Este es el panorama a poco más de un mes del primer lanzamiento."
+        },
+        {
+          "t": "h",
+          "x": "🟢 La lista preliminar: ocho que ya dicen presente"
+        },
+        {
+          "t": "p",
+          "x": "Estos son los conjuntos que hoy aparecen en la lista preliminar para la segunda edición:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Pumas de Salamanca",
+            "Blessed Barber (La Ligua)",
+            "Bombarderos de Illapel",
+            "Guaros de San Felipe",
+            "Piratas de La Calera",
+            "Pandas de Quillota",
+            "Bravos de La Calera",
+            "Vikingos de La Ligua"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "La base es sólida. Están tres de los cuatro semifinalistas de esta temporada, el poder ofensivo de Guaros y los Pandas que pelearon hasta el último domingo. A ellos se suman dos caras nuevas: los Piratas de La Calera, que llegan con jugadores de toda la Quinta Región, y los históricos Vikingos, que le darán a La Ligua un segundo representante en su propio estadio."
+        },
+        {
+          "t": "h",
+          "x": "🔴 En proceso de reestructuración"
+        },
+        {
+          "t": "p",
+          "x": "Máster Pumas, Los Andes y Litoral Maitencillo atraviesan un proceso de reorganización. Son clubes que le dieron vida a la primera edición y que hoy evalúan cómo llegar a la próxima. La puerta de la Copa City 9 sigue abierta para ellos, y ojalá vuelvan a estar en el diamante de La Ligua Park."
+        },
+        {
+          "t": "h",
+          "x": "🟠 Los que se niegan a morir"
+        },
+        {
+          "t": "p",
+          "x": "Atléticos del Caribe no baja los brazos. El club local, que juega en casa cada domingo, sigue buscando la forma de estar en la segunda edición. Los equipos que se niegan a desaparecer son los que le dan alma a un torneo, y la fanaticada de La Ligua lo sabe."
+        },
+        {
+          "t": "h",
+          "x": "🟣 Los que tocan la puerta"
+        },
+        {
+          "t": "p",
+          "x": "El interés crece. Azulejos, Criollos, Marabinos y Leones ya preguntaron por los requisitos para participar. Si se concreta, la Copa sumaría nuevas rivalidades, nuevas figuras y más ciudades en el mapa del softbol de la zona central."
+        },
+        {
+          "t": "h",
+          "x": "Lo que está en juego"
+        },
+        {
+          "t": "p",
+          "x": "La segunda edición se jugará de enero a fines de abril, con premios en efectivo:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Campeón: $1.200.000",
+            "Subcampeón: $600.000",
+            "Tercer lugar: $150.000",
+            "Copa de Consolación: $150.000"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Los ocho mejores de la fase regular irán a cuartos de final, luego semifinales y la gran final, con un juego por el tercer lugar. Además habrá una fecha especial con el Juego de Estrellas, el Jonrón Derby y competencias de velocidad y de receptores."
+        },
+        {
+          "t": "h",
+          "x": "El cupo no se guarda: se asegura"
+        },
+        {
+          "t": "p",
+          "x": "Con un solo estadio, los cupos son limitados. La inscripción tiene un valor de $350.000 y debe estar pagada antes del debut, además de una garantía anti-forfait de $200.000. Los primeros en confirmar serán los primeros en asegurar su lugar."
+        },
+        {
+          "t": "h",
+          "x": "¿Tienes equipo? Esta es tu Copa"
+        },
+        {
+          "t": "p",
+          "x": "La Copa City 9 nació para que locales y extranjeros compartan el diamante cada domingo, sin distingo, por pasión al deporte y no como negocio. Si tienes un equipo, o las ganas de armarlo, este es el momento."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "📲 Inscripciones: +56 9 7554 3196",
+            "📅 Inicio: domingo 10 de enero, Estadio La Ligua Park"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "¡Te esperamos en la segunda edición de la Copa de las 9 ciudades!"
+        }
+      ]
+    },
     {
       "id": "sf-6-diciembre-guia-jornada",
       "tipo": "noticia",
