@@ -381,6 +381,7 @@ window.SITIO = {
     jornada: "Semifinales",
     fecha: "2026-12-06",
     slides: [
+      {"tag": "Juego de Estrellas · 13 de diciembre", "img": "assets/noticias/je2026-portada.jpg", "pos": "50% 20%", "alt": "Juego de Estrellas 2026 de la Copa City 9", "titulo": "Juego de Estrellas 2026", "bajada": "Velocidad, receptores, Jonrón Derby, Cordilleranos vs. Costaneros y Padres vs. Piratas. Domingo 13 de diciembre desde las 10:00 AM.", "corto": "Juego de Estrellas: el programa", "link": "#articulo-juego-de-estrellas-2026-programa"},
       {"tag": "La gran final · 20 de diciembre", "img": "assets/noticias/final-pumas-bombarderos-portada.jpg", "pos": "50% 40%", "alt": "Pumas de Salamanca y Bombarderos de Illapel frente al trono de la Copa City 9", "titulo": "¡Habemus final! Pumas vs. Bombarderos", "bajada": "Pumas blanqueó 9-0 a Bravos y Bombarderos venció 10-4 a Blessed. El 20 de diciembre se corona el primer campeón de la Copa City 9.", "corto": "La final: Pumas vs. Bombarderos", "link": "#articulo-habemus-final-pumas-bombarderos"},
       {"tag": "Segunda edición · Inscripciones abiertas", "img": "assets/noticias/ed2-panorama-portada.jpg", "pos": "20% 50%", "alt": "Equipos candidatos a la segunda edición de la Copa City 9", "titulo": "¿Quién se anota?", "bajada": "Ocho clubes en la lista preliminar y cuatro tocando la puerta. La segunda edición arranca el 10 de enero. Inscripciones: +56 9 7554 3196.", "corto": "Segunda edición: ¿quién se anota?", "link": "#articulo-ed2-panorama-quien-se-anota"},
       {"tag": "Evento especial · 13 de diciembre", "img": "assets/noticias/jonron-derby-portada.jpg", "pos": "left center", "alt": "Los 10 cañoneros del Jonrón Derby de la Copa City 9", "titulo": "Jonrón Derby: los 10 cañoneros", "bajada": "José Rojas, Carlos Gabriel, Cristian Toro, Maikol Matheus y Carlos Javier encabezan la lista. El duelo de cuadrangulares será el domingo 13 de diciembre.", "corto": "Jonrón Derby: los 10 elegidos", "link": "#articulo-jonron-derby-10-canoneros"},
@@ -564,6 +565,125 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "juego-de-estrellas-2026-programa",
+      "tipo": "noticia",
+      "titulo": "Juego de Estrellas 2026: programa, competencias y reglas de la gran fiesta de la Copa City 9",
+      "bajada": "El domingo 13 de diciembre, La Ligua Park vive una jornada completa: velocidad, receptores, Jonrón Derby, Cordilleranos vs. Costaneros y el Juego de Bienvenida entre Padres y Piratas.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-07",
+      "portada": "assets/noticias/je2026-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "La Copa City 9 cierra su primera temporada con una fiesta. El domingo 13 de diciembre, desde las 10 de la mañana, el Estadio La Ligua Park recibe el Juego de Estrellas 2026: una jornada completa con tres competencias de habilidad, el duelo entre Cordilleranos y Costaneros y la presentación de los primeros equipos de la segunda edición."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/je2026-brochure-1-portada.jpg",
+          "pie": "Juego de Estrellas 2026 de la Copa City 9"
+        },
+        {
+          "t": "h",
+          "x": "El programa"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "10:00 AM · Competencia de velocidad",
+            "10:00 AM · Competencia de receptores",
+            "11:00 AM · Jonrón Derby",
+            "1:00 PM · Juego de Estrellas: Cordilleranos vs. Costaneros",
+            "3:30 PM · Juego de Bienvenida: Padres vs. Piratas"
+          ]
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/je2026-brochure-2-programa.jpg",
+          "pie": "El programa del domingo 13 de diciembre"
+        },
+        {
+          "t": "h",
+          "x": "Competencia de velocidad"
+        },
+        {
+          "t": "p",
+          "x": "El corredor sale desde el home y recorre las cuatro bases contra el reloj. Los dos mejores tiempos pasan a la final, y gana quien complete la vuelta en el menor tiempo."
+        },
+        {
+          "t": "h",
+          "x": "Competencia de receptores"
+        },
+        {
+          "t": "p",
+          "x": "El cátcher, en su posición habitual, recibe el lanzamiento del pitcher, se para y tira a la segunda base, donde estará un caucho (neumático). Si la pelota pega en el caucho suma un punto; si pasa por dentro, suma dos. Gana quien acumule más puntos."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/je2026-brochure-3-habilidades.jpg",
+          "pie": "Las reglas de velocidad y receptores"
+        },
+        {
+          "t": "h",
+          "x": "Jonrón Derby"
+        },
+        {
+          "t": "p",
+          "x": "Participan los líderes en cuadrangulares, con un pelotero por equipo. En la ronda inicial, cada bateador tiene 7 outs y al final se cuentan sus jonrones válidos. Los dos con más jonrones pasan a la final, que se juega contra el reloj: cada finalista tendrá 3 minutos para conectar la mayor cantidad de cuadrangulares. Gana el que conecte más."
+        },
+        {
+          "t": "p",
+          "x": "La liga entrega un trofeo al campeón del Derby. Como es tradición en La Ligua, los participantes pueden acordar entre ellos una inscripción de $10.000 por jugador, y el ganador se lleva todo. Es decisión de los jugadores: la liga ofrece el espectáculo y el trofeo."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/je2026-brochure-4-derby.jpg",
+          "pie": "El formato del Jonrón Derby"
+        },
+        {
+          "t": "h",
+          "x": "Juego de Estrellas: Cordilleranos vs. Costaneros"
+        },
+        {
+          "t": "p",
+          "x": "A la 1 de la tarde, los mejores de la Copa se dividen en dos selecciones de 14 jugadores. Los Cordilleranos reúnen a Pumas de Salamanca, Máster Pumas, Bombarderos de Illapel, Guaros de San Felipe y Los Andes. Los Costaneros, a Atléticos del Caribe, Blessed Barber, Litoral Maitencillo, Pandas de Quillota y Bravos de La Calera."
+        },
+        {
+          "t": "h",
+          "x": "Juego de Bienvenida: Padres vs. Piratas"
+        },
+        {
+          "t": "p",
+          "x": "La jornada cierra a las 3:30 de la tarde con la presentación de dos equipos que debutarán en la segunda edición de la Copa City 9: Los Padres de Puchuncaví y los Piratas de La Calera."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/je2026-brochure-5-juegos.jpg",
+          "pie": "Los juegos del día"
+        },
+        {
+          "t": "h",
+          "x": "Para todos los equipos"
+        },
+        {
+          "t": "p",
+          "x": "La idea es que cada club tenga representantes en las competencias. Los equipos que deseen participar pueden inscribir a un jugador por prueba con la directiva de la liga."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "📍 Estadio La Ligua Park",
+            "📅 Domingo 13 de diciembre, desde las 10:00 AM",
+            "📺 En vivo por @ligadelaligua y @mignerentodo",
+            "🤝 Patrocinante oficial: D&D Ingenieros Ltda."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "¡Lleva a tu familia! La fiesta del softbol cierra la temporada."
+        }
+      ]
+    },
     {
       "id": "habemus-final-pumas-bombarderos",
       "tipo": "noticia",
