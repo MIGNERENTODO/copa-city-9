@@ -378,13 +378,11 @@ window.SITIO = {
   patrocinadores: [],
 
   portada: {
-    jornada: "Jornada 13",
-    fecha: "2026-11-29",
+    jornada: "Semifinales",
+    fecha: "2026-12-06",
     slides: [
+      {"tag": "La gran final · 20 de diciembre", "img": "assets/noticias/final-pumas-bombarderos-portada.jpg", "pos": "50% 40%", "alt": "Pumas de Salamanca y Bombarderos de Illapel frente al trono de la Copa City 9", "titulo": "¡Habemus final! Pumas vs. Bombarderos", "bajada": "Pumas blanqueó 9-0 a Bravos y Bombarderos venció 10-4 a Blessed. El 20 de diciembre se corona el primer campeón de la Copa City 9.", "corto": "La final: Pumas vs. Bombarderos", "link": "#articulo-habemus-final-pumas-bombarderos"},
       {"tag": "Segunda edición · Inscripciones abiertas", "img": "assets/noticias/ed2-panorama-portada.jpg", "pos": "20% 50%", "alt": "Equipos candidatos a la segunda edición de la Copa City 9", "titulo": "¿Quién se anota?", "bajada": "Ocho clubes en la lista preliminar y cuatro tocando la puerta. La segunda edición arranca el 10 de enero. Inscripciones: +56 9 7554 3196.", "corto": "Segunda edición: ¿quién se anota?", "link": "#articulo-ed2-panorama-quien-se-anota"},
-      {"tag": "Semifinales · Domingo 6 de diciembre", "img": "assets/noticias/sf-6dic-guia-portada.jpg", "pos": "8% 50%", "alt": "Programa de las semifinales de la Copa City 9 del domingo 6 de diciembre", "titulo": "6 de diciembre: la guía de las semifinales", "bajada": "10:00 Pumas vs. Bravos · 12:00 Bombarderos vs. Blessed · 2:00 PM Pandas vs. Atléticos · 4:00 PM Guaros vs. Litoral.", "corto": "Guía de las semifinales del 6 de diciembre", "link": "#articulo-sf-6-diciembre-guia-jornada"},
-      {"tag": "Semifinales · 6 de diciembre", "img": "assets/noticias/semifinales-portada.jpg", "pos": "center center", "alt": "Jugadores de Blessed Barber's, Bombarderos de Illapel, Pumas de Salamanca y Bravos de La Calera, los cuatro semifinalistas de la Copa City 9", "titulo": "¡Llegó la hora de la verdad!", "bajada": "Blessed Barber's vs. Bombarderos y Pumas vs. Bravos: las semifinales se juegan el domingo 6 de diciembre en La Ligua Park. Además, la Copa de Consolación.", "corto": "Semifinales: así quedan los cruces", "link": "#articulo-semifinales-copa-city-9-6-diciembre"},
-      {"tag": "Jornada 13 · Semifinal", "img": "assets/noticias/bombarderos-semifinal-portada.jpg", "pos": "88% 40%", "alt": "Bombarderos de Illapel celebra su pase a la semifinal de la Copa City 9", "titulo": "¡Bombarderos a la semifinal!", "bajada": "Illapel venció 16 a 4 a Litoral Maitencillo y completa el cuadro: Pumas, Blessed Barber, Bravos y Bombarderos van por la Copa City 9.", "corto": "Bombarderos a la semifinal", "link": "#articulo-bombarderos-semifinal-jornada-13"},
       {"tag": "Evento especial · 13 de diciembre", "img": "assets/noticias/jonron-derby-portada.jpg", "pos": "left center", "alt": "Los 10 cañoneros del Jonrón Derby de la Copa City 9", "titulo": "Jonrón Derby: los 10 cañoneros", "bajada": "José Rojas, Carlos Gabriel, Cristian Toro, Maikol Matheus y Carlos Javier encabezan la lista. El duelo de cuadrangulares será el domingo 13 de diciembre.", "corto": "Jonrón Derby: los 10 elegidos", "link": "#articulo-jonron-derby-10-canoneros"},
       {"tag": "Juego de Estrellas · 13 de diciembre", "img": "assets/noticias/juego-estrellas-portada.jpg", "pos": "center center", "alt": "Juego de Estrellas de la Copa City 9: Cordilleranos contra Costaneros", "titulo": "Cordilleranos vs. Costaneros", "bajada": "La cordillera y la costa se miden en el Juego de Estrellas. Conoce a los 14 elegidos de cada selección.", "corto": "Juego de Estrellas: los 28 elegidos", "link": "#articulo-juego-estrellas-cordilleranos-costaneros"},
       {"tag": "Regreso · Pumas de Salamanca", "img": "assets/noticias/daniel-carballo-portada.jpg", "pos": "center 30%", "alt": "Daniel “El Loco” Carballo, lanzador de Pumas de Salamanca", "titulo": "Vuelve el loco", "bajada": "Daniel “El Loco” Carballo regresa a La Ligua Park este domingo 22 de noviembre para enfrentar al campeón Guaros de San Felipe.", "corto": "Vuelve “El Loco” Carballo", "link": "#articulo-volvio-la-locura-daniel-carballo"},
@@ -566,6 +564,125 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "habemus-final-pumas-bombarderos",
+      "tipo": "noticia",
+      "titulo": "¡Habemus final! Pumas y Bombarderos, la revancha por la corona de la Copa City 9",
+      "bajada": "Pumas de Salamanca blanqueó 9 a 0 a Bravos de La Calera de la mano de Antonio Olivares, y Bombarderos de Illapel venció 10 a 4 a Blessed Barber con Kennedy Infante en la lomita. El domingo 20 de diciembre se define el primer campeón de la Copa de las 9 ciudades. En la Consolación, Pandas de Quillota se mide con Guaros de San Felipe.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-07",
+      "portada": "assets/noticias/final-pumas-bombarderos-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "El domingo 6 de diciembre, el Estadio La Ligua Park vivió una jornada de semifinales a la altura de lo que estaba en juego. Cuatro juegos, ocho equipos y cuatro boletos a las finales. Cuando cayó la tarde, el cuadro estaba completo: Pumas de Salamanca y Bombarderos de Illapel jugarán por la Copa City 9, y Pandas de Quillota y Guaros de San Felipe, por la Copa de Consolación."
+        },
+        {
+          "t": "h",
+          "x": "Antonio Olivares, un brazo para la historia"
+        },
+        {
+          "t": "p",
+          "x": "La jornada abrió con una actuación que se recordará por mucho tiempo. Antonio Olivares se echó el equipo a los hombros y, desde la lomita, dominó a la ofensiva de Bravos de La Calera con 13 ponches. Sin espacio para reaccionar, los caleranos no pudieron anotar, y Pumas de Salamanca se impuso 9 carreras por 0. Olivares, lanzador y figura del encuentro, fue elegido el jugador más valioso, y Pumas selló su pase a la gran final."
+        },
+        {
+          "t": "h",
+          "x": "Kennedy Infante y la solidez de Illapel"
+        },
+        {
+          "t": "p",
+          "x": "A segunda hora, Bombarderos de Illapel enfrentó a Blessed Barber, el líder de la fase regular, y lo despachó 10 carreras por 4. El lanzador Kennedy Infante fue el MVP del encuentro y confirmó el gran momento que vive: también había sido el MVP en la jornada que le dio a Illapel el boleto a la semifinal."
+        },
+        {
+          "t": "h",
+          "x": "Dos historias que se cruzan otra vez"
+        },
+        {
+          "t": "p",
+          "x": "Esta final tiene sabor a revancha. Hace dos torneos, Pumas y Bombarderos ya se vieron las caras por un título, en una serie al mejor de tres. Aquella vez Illapel barrió a Pumas, ganando sus dos juegos por nocaut, y se llevó el único campeonato de su vitrina."
+        },
+        {
+          "t": "p",
+          "x": "Desde entonces, Bombarderos se convirtió en un habitual de las finales. Con esta, llega a su cuarta final. En las anteriores sumó un campeonato y dos subcampeonatos, ambos ante Guaros de San Felipe."
+        },
+        {
+          "t": "p",
+          "x": "Pumas de Salamanca, por su parte, llega a su segunda final en tres torneos en La Ligua, donde ya tiene un tercer lugar y un subcampeonato. Es el equipo emblema del softbol del Choapa, con seis campeonatos en la Liga del Choapa y uno en la Liga de Ovalle, más el tercer lugar en la Liga de Cerro Navia. Esa aventura en Santiago lo obligó a reinventarse: al quedar con pocos jugadores, armó un plantel que mezcla peloteros de Salamanca y de la capital."
+        },
+        {
+          "t": "h",
+          "x": "Ex Pumas en la vereda del frente"
+        },
+        {
+          "t": "p",
+          "x": "La final tiene otro ingrediente especial. Bombarderos reúne en su plantel a varios jugadores que alguna vez vistieron la camiseta de Pumas: Jhorman Mata, Sergio González, Ángel Parra, Jaime Zamora, Carlos Lizcano, Joan Arismendi y Roberto Cubillán. El domingo 20 se verán las caras con sus antiguos compañeros."
+        },
+        {
+          "t": "h",
+          "x": "Cara a cara: defensa contra ofensiva"
+        },
+        {
+          "t": "p",
+          "x": "Todo indica que será una final muy pareja, porque se enfrentan dos estilos distintos."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Bombarderos de Illapel: un equipo que casi no comete errores. Su fortaleza está en una gran defensiva, con jugadores capaces de cambiar el resultado de un juego. Al bate, el líder es Roberto Cubillán, que terminó la fase regular con .650, y en la lomita manda Sergio González, el lanzador con más victorias del torneo, con 6.",
+            "Pumas de Salamanca: la ofensiva más productiva de la Copa, con 113 carreras en la fase regular, la mayor cantidad del torneo. Sus líderes son Wilmer Borjas, Antonio Olivares y Howard González. En el plantel también está la vieja guardia, los que llevan ocho años en la organización: Maldoni Rebollo, Howard González y Migner Acosta."
+          ]
+        },
+        {
+          "t": "h",
+          "x": "¿Segundo título o el octavo?"
+        },
+        {
+          "t": "p",
+          "x": "La pregunta es simple. Si gana Bombarderos, sumará el segundo trofeo a su vitrina. Si gana Pumas, celebrará el octavo título de su historia. La respuesta, el domingo 20 de diciembre."
+        },
+        {
+          "t": "h",
+          "x": "Copa de Consolación: Pandas vs. Guaros"
+        },
+        {
+          "t": "p",
+          "x": "La lucha por el segundo trofeo de la temporada también tiene finalistas. Pandas de Quillota derrotó a Atléticos del Caribe, y a última hora el doble campeón Guaros de San Felipe venció a Litoral Maitencillo. El 20 de diciembre, Pandas y Guaros se juegan la Copa de Consolación."
+        },
+        {
+          "t": "h",
+          "x": "La cita"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "📅 Domingo 20 de diciembre (horarios por confirmar)",
+            "📍 Estadio La Ligua Park",
+            "🏆 Final de la Copa City 9: Pumas de Salamanca vs. Bombarderos de Illapel",
+            "🥈 Final de la Copa de Consolación: Pandas de Quillota vs. Guaros de San Felipe",
+            "📺 En vivo por @ligadelaligua y @mignerentodo"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "¡No te lo pierdas!"
+        }
+      ]
+    },
+    {
+      "id": "resumen-jornada-13",
+      "tipo": "juego",
+      "titulo": "Resumen de la Jornada 13: ¡Bombarderos a la semifinal!",
+      "bajada": "Illapel venció 16 a 4 a Litoral Maitencillo y completa el cuadro: Pumas, Blessed Barber, Bravos y Bombarderos van por la Copa City 9.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-11-29",
+      "portada": "assets/noticias/bombarderos-semifinal-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Así se vivió la Jornada 13 de la Copa City 9, jugada el domingo 29 de noviembre en el Estadio La Ligua Park. Este resumen reúne los titulares y resultados que acompañaron la portada de la página durante esa semana."
+        }
+      ]
+    },
     {
       "id": "ed2-panorama-quien-se-anota",
       "tipo": "noticia",
