@@ -228,11 +228,13 @@ th.sorted{color:var(--red)}
 .team-banner .rec span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
 @media (max-width:520px){.team-banner{grid-template-columns:1fr}}
 .roster{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr))}
-.pl{overflow:hidden;display:grid}
-.pl .ph{aspect-ratio:4/5;max-width:100%;position:relative;background:var(--surface-2)}
+.pl{overflow:hidden;display:grid;align-content:start}
+.pl .ph{aspect-ratio:4/5;width:100%;max-width:100%;align-self:start;position:relative;background:var(--surface-2)}
 .pl .ph img{width:100%;height:100%;object-fit:cover}
 .pl .ph .num{position:absolute;left:8px;bottom:8px;background:var(--navy);color:#fff;font-family:var(--display);font-weight:800;font-size:18px;padding:1px 8px;border-radius:4px}
 .pl .ph .ini{position:absolute;inset:0;border-radius:0;font-size:44px}
+.pl .ph .fv{position:absolute;right:8px;bottom:8px;display:grid;justify-items:end;background:#FFC72C;color:#041E42;font-family:var(--display);font-weight:800;font-size:17px;line-height:1.05;padding:3px 8px 4px;border-radius:5px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.pl .ph .fv small{font-family:inherit;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;opacity:.85}
 .pl .tx{padding:10px 12px;display:grid;gap:2px}
 .pl .tx b{font-size:15px;line-height:1.2}
 .pl .pos{font-family:var(--display);font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
@@ -635,6 +637,7 @@ footer{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
 <script src="assets/js/qrcode.js"></script>
 <script src="assets/js/carnet.js"></script>
 <script src="datos/fotos-jugadores.js"></script>
+<script src="datos/fichas.js"></script>
 <script>
 (function(){
 "use strict";
@@ -1270,6 +1273,7 @@ V.equipo=function(id){
   var h='<section class="team-banner" style="background:linear-gradient(120deg,'+esc(t.color)+' 0%,'+esc(t.color)+' 45%,#041E42 100%)">'+(t.logo?'<img src="'+esc(t.logo)+'" alt="Logo '+esc(t.nombre)+'">':'<span></span>')+
     '<div><div class="eyebrow" style="color:#fff;opacity:.85">'+esc(t.ciudad)+'</div><h1>'+esc(t.nombre)+'</h1><div class="rec">'+
     (f?'<div><b>'+f.pos+'°</b><span>Posición</span></div><div><b>'+f.g+'-'+f.p+(f.e?'-'+f.e:'')+'</b><span>G-P'+(f.e?'-E':'')+'</span></div><div><b>'+f.pts+'</b><span>Puntos</span></div><div><b>'+(f.dif>0?"+":"")+f.dif+'</b><span>Dif. carreras</span></div>':'')+'</div>'+botonCompartir("Compartir equipo")+'</div></section>';
+  function fichaDe(nombre,eq){ var m=(window.FICHAS||{})[eq]||{}, k=norm(nombre).replace(/[0-9]/g,"").replace(/\s+/g," ").trim(); if(m[k]) return m[k]; var r=0; Object.keys(m).forEach(function(x){ if(!r && mismoJugador(x,nombre)) r=m[x]; }); return r; }
   var R=S.rosters[id]||{}, base=(R.jugadores||[]).map(function(j){ return {nombre:j.nombre,posicion:j.posicion,foto:j.foto,numero:j.numero||""}; });
   if(!M.demo) Object.keys(M.players).forEach(function(pid){ var p=M.players[pid]; if(p.equipo!==id) return;
     if(base.some(function(j){ return mismoJugador(j.nombre,p.nombre); })) return;
@@ -1278,8 +1282,8 @@ V.equipo=function(id){
   if(!base.length) h+=empty("Roster por publicar","La lista de jugadores de "+esc(t.nombre)+" se publica apenas el club la entregue.");
   else h+='<div class="roster">'+base.map(function(j){ var st=statsDe(j.nombre,id), num=j.numero||st.numero, line="";
       if(st.b&&st.b.ap) line='AVG '+fmt3(st.b.avg)+' · HR '+st.b.hr+' · CI '+st.b.ci;
-      var dv=directivo(j.nombre);
-      return '<div class="card pl"><div class="ph">'+(j.foto?'<img src="'+esc(j.foto)+'" alt="'+esc(j.nombre)+'" loading="lazy">':'<span class="ini" style="background:'+esc(t.color)+'">'+esc(initials(j.nombre))+'</span>')+(num?'<span class="num">#'+esc(num)+'</span>':'')+'</div><div class="tx"><span class="pos">'+esc(j.posicion||"Jugador")+'</span><b>'+esc(j.nombre)+'</b><span class="st">'+(line||"Sin estadísticas aún")+'</span>'+(dv?'<span class="badge-dir">Directiva · '+esc(dv.cargo.split(" de la ")[0])+'</span>':'')+'</div></div>'; }).join("")+'</div>';
+      var dv=directivo(j.nombre), fv=fichaDe(j.nombre,id);
+      return '<div class="card pl"><div class="ph">'+(j.foto?'<img src="'+esc(j.foto)+'" alt="'+esc(j.nombre)+'" loading="lazy">':'<span class="ini" style="background:'+esc(t.color)+'">'+esc(initials(j.nombre))+'</span>')+(num?'<span class="num">#'+esc(num)+'</span>':'')+(fv?'<span class="fv" title="Valor de la ficha según la Normativa de fichas y traspasos"><small>Valor ficha</small>$'+fv.toLocaleString("es-CL")+'</span>':'')+'</div><div class="tx"><span class="pos">'+esc(j.posicion||"Jugador")+'</span><b>'+esc(j.nombre)+'</b><span class="st">'+(line||"Sin estadísticas aún")+'</span>'+(dv?'<span class="badge-dir">Directiva · '+esc(dv.cargo.split(" de la ")[0])+'</span>':'')+'</div></div>'; }).join("")+'</div>';
   h+='</section>';
   var js=M.cal.filter(function(c){return (c.local===id||c.visita===id)&&(c.juego||c.fecha>=hoyISO());});
   h+='<section>'+secH("Juegos","calendario","Calendario completo")+(js.length?'<div class="card">'+js.map(matchRow).join("")+'</div>':empty("Sin juegos programados","Los juegos de este equipo aparecerán cuando se publique el calendario."))+'</section>';
