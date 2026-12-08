@@ -338,8 +338,7 @@ window.SITIO = {
       ]
     },
     { nombre: "Yosguar García", apodo: "El Árabe", cargo: "Tesorero", foto: "assets/directiva/yosguar-garcia.jpg", hitos: [], bio: [] },
-    { nombre: "Pedro Rojas", cargo: "Secretario", foto: "assets/directiva/pedro-rojas.jpg", hitos: ["Jugador de Atléticos del Caribe · #5"], equipo: "atleticos", bio: [] },
-    { nombre: "Wilson Terán", cargo: "Director de Mantenimiento", foto: "assets/directiva/wilson-teran.jpg", hitos: ["Jugador de Atléticos del Caribe · #3"], equipo: "atleticos", bio: [] }
+    { nombre: "Pedro Rojas", cargo: "Secretario", foto: "assets/directiva/pedro-rojas.jpg", hitos: ["Jugador de Atléticos del Caribe · #5"], equipo: "atleticos", bio: [] }
   ],
 
   /* El primero de la lista es el actual. Ejemplo de formato:
@@ -1224,7 +1223,7 @@ window.SITIO = {
         },
         {
           "t": "p",
-          "x": "Detrás de cada jornada hay un equipo trabajando. La directiva de la Copa City 9, integrada por Migner Acosta (presidente), Yosguar García (tesorero), Pedro Rojas (secretario) y Wilson Terán (director), produce el torneo de principio a fin: la programación, las estadísticas de cada turno, los reconocimientos a los mejores de cada fecha, las transmisiones en vivo por YouTube e Instagram y esta página web, donde los fanáticos siguen los resultados, votan por el MVP del público y forman parte del programa de Fanáticos."
+          "x": "Detrás de cada jornada hay un equipo trabajando. La directiva de la Copa City 9, integrada por Migner Acosta (presidente), Yosguar García (tesorero) y Pedro Rojas (secretario), produce el torneo de principio a fin: la programación, las estadísticas de cada turno, los reconocimientos a los mejores de cada fecha, las transmisiones en vivo por YouTube e Instagram y esta página web, donde los fanáticos siguen los resultados, votan por el MVP del público y forman parte del programa de Fanáticos."
         },
       {"t": "h", "x": "Un presidente que se pone la camiseta"},
       {"t": "img", "id": "assets/noticias/semis-migner-reconocimiento.jpg", "pie": "Migner Acosta, presidente de la Liga de La Ligua, entrega el reconocimiento al jugador destacado del juego Guaros de San Felipe vs. Blessed Barber's"},
