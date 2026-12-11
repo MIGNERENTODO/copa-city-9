@@ -380,11 +380,11 @@ window.SITIO = {
     jornada: "Semifinales",
     fecha: "2026-12-06",
     slides: [
+      {"tag": "Juego de Estrellas · 13 de diciembre", "img": "assets/noticias/je2026-convocatoria-slide.jpg", "pos": "50% 20%", "alt": "Convocatoria oficial del Juego de Estrellas 2026: Cordilleranos contra Costaneros", "titulo": "Convocatoria oficial: 41 estrellas", "bajada": "19 Cordilleranos y 22 Costaneros este domingo en La Ligua Park. Competencias 10:00 AM, Juego de Estrellas 1:30 PM. Hay pronóstico de lluvia: la jornada podría aplazarse.", "corto": "Juego de Estrellas: la convocatoria", "link": "#articulo-convocatoria-juego-de-estrellas-2026"},
       {"tag": "Juego de Estrellas · 13 de diciembre", "img": "assets/noticias/je2026-portada.jpg", "pos": "50% 20%", "alt": "Juego de Estrellas 2026 de la Copa City 9", "titulo": "Juego de Estrellas 2026", "bajada": "Velocidad, receptores, Jonrón Derby, Cordilleranos vs. Costaneros y Padres vs. Piratas. Domingo 13 de diciembre desde las 10:00 AM.", "corto": "Juego de Estrellas: el programa", "link": "#articulo-juego-de-estrellas-2026-programa"},
       {"tag": "La gran final · 20 de diciembre", "img": "assets/noticias/final-pumas-bombarderos-portada.jpg", "pos": "50% 40%", "alt": "Pumas de Salamanca y Bombarderos de Illapel frente al trono de la Copa City 9", "titulo": "¡Habemus final! Pumas vs. Bombarderos", "bajada": "Pumas blanqueó 9-0 a Bravos y Bombarderos venció 10-4 a Blessed. El 20 de diciembre se corona el primer campeón de la Copa City 9.", "corto": "La final: Pumas vs. Bombarderos", "link": "#articulo-habemus-final-pumas-bombarderos"},
       {"tag": "Segunda edición · Inscripciones abiertas", "img": "assets/noticias/ed2-panorama-portada.jpg", "pos": "20% 50%", "alt": "Equipos candidatos a la segunda edición de la Copa City 9", "titulo": "¿Quién se anota?", "bajada": "Ocho clubes en la lista preliminar y cuatro tocando la puerta. La segunda edición arranca el 10 de enero. Inscripciones: +56 9 7554 3196.", "corto": "Segunda edición: ¿quién se anota?", "link": "#articulo-ed2-panorama-quien-se-anota"},
       {"tag": "Evento especial · 13 de diciembre", "img": "assets/noticias/jonron-derby-portada.jpg", "pos": "left center", "alt": "Los 10 cañoneros del Jonrón Derby de la Copa City 9", "titulo": "Jonrón Derby: los 10 cañoneros", "bajada": "José Rojas, Carlos Gabriel, Cristian Toro, Maikol Matheus y Carlos Javier encabezan la lista. El duelo de cuadrangulares será el domingo 13 de diciembre.", "corto": "Jonrón Derby: los 10 elegidos", "link": "#articulo-jonron-derby-10-canoneros"},
-      {"tag": "Juego de Estrellas · 13 de diciembre", "img": "assets/noticias/juego-estrellas-portada.jpg", "pos": "center center", "alt": "Juego de Estrellas de la Copa City 9: Cordilleranos contra Costaneros", "titulo": "Cordilleranos vs. Costaneros", "bajada": "La cordillera y la costa se miden en el Juego de Estrellas. Conoce a los 14 elegidos de cada selección.", "corto": "Juego de Estrellas: los 28 elegidos", "link": "#articulo-juego-estrellas-cordilleranos-costaneros"},
       {"tag": "Regreso · Pumas de Salamanca", "img": "assets/noticias/daniel-carballo-portada.jpg", "pos": "center 30%", "alt": "Daniel “El Loco” Carballo, lanzador de Pumas de Salamanca", "titulo": "Vuelve el loco", "bajada": "Daniel “El Loco” Carballo regresa a La Ligua Park este domingo 22 de noviembre para enfrentar al campeón Guaros de San Felipe.", "corto": "Vuelve “El Loco” Carballo", "link": "#articulo-volvio-la-locura-daniel-carballo"},
       {"tag": "Opinión · Editorial del presidente", "img": "assets/noticias/editorial-tres-meses-portada.jpg", "pos": "center 30%", "alt": "Jugadores de Pumas de Salamanca y Blessed Barber's abrazados en el Estadio La Ligua Park", "titulo": "Tres meses sumando voluntades", "bajada": "De cinco a diez equipos en tres meses. Migner Acosta Yánez hace un balance del trabajo compartido de la directiva de la Copa City 9.", "corto": "Editorial: tres meses sumando voluntades", "link": "#articulo-editorial-tres-meses-sumando-voluntades"},
       {"tag": "Segunda edición · Bienvenidos", "img": "assets/noticias/piratas-v-region-portada.jpg", "pos": "75% 45%", "alt": "Bandera de Los Piratas de la V Región, nuevo equipo de la Copa City 9", "titulo": "¡Al abordaje! Llegan los Piratas", "bajada": "Los Piratas de la V Región se suman oficialmente a la segunda edición de la Copa City 9. Los cupos se están llenando.", "corto": "Llegan los Piratas de la V Región", "link": "#articulo-piratas-v-region-segunda-edicion"},
@@ -565,6 +565,104 @@ window.SITIO = {
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
     {
+      "id": "convocatoria-juego-de-estrellas-2026",
+      "tipo": "noticia",
+      "titulo": "Convocatoria oficial del Juego de Estrellas 2026: 41 estrellas para Cordilleranos y Costaneros",
+      "bajada": "El domingo 13 de diciembre, La Ligua Park recibe a 19 Cordilleranos y 22 Costaneros. Competencias desde las 10:00 AM, Juego de Estrellas a la 1:30 PM y Padres vs. Piratas a las 3:30 PM. Atentos al pronóstico de lluvia.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-11",
+      "portada": "assets/noticias/je2026-convocatoria-portada.jpg",
+      "bloques": [
+        {
+          "t": "cita",
+          "x": "Atención: hay pronóstico de lluvia para el fin de semana. Si el clima no lo permite, la jornada del domingo podría aplazarse. Cualquier cambio se informará por las redes de la liga."
+        },
+        {
+          "t": "p",
+          "x": "La Liga de La Ligua da a conocer la convocatoria oficial del Juego de Estrellas 2026 de la Copa City 9. Son 41 jugadores, 19 Cordilleranos y 22 Costaneros, con representantes de los nueve clubes que terminaron el campeonato. El encuentro se jugará este domingo 13 de diciembre en el Estadio La Ligua Park, dentro de una jornada completa que comienza a las 10 de la mañana."
+        },
+        {
+          "t": "h",
+          "x": "El programa del domingo"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "10:00 AM · Competencias de habilidad: velocidad, receptores y Jonrón Derby",
+            "1:30 PM · Juego de Estrellas: Cordilleranos vs. Costaneros",
+            "3:30 PM · Juego de Bienvenida: Padres vs. Piratas"
+          ]
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/je2026-programa-domingo.jpg",
+          "pie": "El programa del domingo 13 de diciembre en La Ligua Park."
+        },
+        {
+          "t": "p",
+          "x": "El Juego de Bienvenida presenta a dos equipos que se suman a la segunda edición de la Copa City 9: los Padres de Puchuncaví y los Piratas de La Calera."
+        },
+        {
+          "t": "h",
+          "x": "Cordilleranos: 19 convocados"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/je2026-convocatoria-cordilleranos.jpg",
+          "pie": "Los 19 Cordilleranos del Juego de Estrellas 2026."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Pumas de Salamanca (6): Maldoni Rebollo, Julio Parra, Daniel Romero, Cristian Toro, Accemed García, Howard González",
+            "Guaros de San Felipe (6): Anthony Freitez, Roberto Echemendia, Pedro Leal, Juan Romero, Gilbert Hernández, Willer Ochoa",
+            "Bombarderos de Illapel (5): Roberto Cubillán, Sergio González, Ángel Parra, Alejandro Mirelles, Pedro Torres",
+            "Máster Pumas (2): Johan Quevedo, Argenis Soto"
+          ]
+        },
+        {
+          "t": "h",
+          "x": "Costaneros: 22 convocados"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/je2026-convocatoria-costaneros.jpg",
+          "pie": "Los 22 Costaneros del Juego de Estrellas 2026."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Pandas de Quillota (6): José Rojas, Alfonso Burgos, Edwin Romero, José León, Simón Velásquez, Julio Romero",
+            "Blessed Barber's (5): Wilmer Urbina, Maikol Matheus, Ender Huz, Ángel Azuaje, Robert Peraza",
+            "Bravos de La Calera (4): Carlos Gabriel, Daniel Castillo, Carlos Javier, Jhon Aljuria",
+            "Litoral Maitencillo (4): Yosleiker Saavedra, Marcos Gonzales, Orlando Zarón, Javier Heredia",
+            "Atléticos del Caribe (3): Eliecer Cordero, Pedro Rojas, Wilson Terán"
+          ]
+        },
+        {
+          "t": "h",
+          "x": "Cómo se armó la convocatoria"
+        },
+        {
+          "t": "p",
+          "x": "La convocatoria amplía la primera lista de 28 elegidos. Se mantuvieron los jugadores de esa nómina y se sumaron los mejores OPS (porcentaje de embasado más slugging) de la fase regular completa, con al menos 10 veces al bate. Cada club tiene un mínimo de 2 y un máximo de 6 convocados. La Directiva incorporó además a Robert Peraza (Blessed Barber's) y Javier Heredia (Litoral Maitencillo). Los Andes no participa, por estar excluido del campeonato."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "📍 Estadio La Ligua Park",
+            "📅 Domingo 13 de diciembre, desde las 10:00 AM",
+            "🌧️ Sujeto a las condiciones del clima",
+            "📺 En vivo por @ligadesoftbol_laligua y @mignerentodo"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "¡Felicitaciones a los convocados! Los esperamos el domingo con la familia para cerrar la temporada a lo grande."
+        }
+      ]
+    },
+    {
       "id": "juego-de-estrellas-2026-programa",
       "tipo": "noticia",
       "titulo": "Juego de Estrellas 2026: programa, competencias y reglas de la gran fiesta de la Copa City 9",
@@ -573,6 +671,7 @@ window.SITIO = {
       "fecha": "2026-12-07",
       "portada": "assets/noticias/je2026-portada.jpg",
       "bloques": [
+        {"t": "cita", "x": "Actualización 11 de diciembre: el Juego de Estrellas se juega a la 1:30 PM. Ya está publicada la convocatoria oficial con los 41 jugadores. Hay pronóstico de lluvia y la jornada podría aplazarse."},
         {
           "t": "p",
           "x": "La Copa City 9 cierra su primera temporada con una fiesta. El domingo 13 de diciembre, desde las 10 de la mañana, el Estadio La Ligua Park recibe el Juego de Estrellas 2026: una jornada completa con tres competencias de habilidad, el duelo entre Cordilleranos y Costaneros y la presentación de los primeros equipos de la segunda edición."
@@ -592,7 +691,7 @@ window.SITIO = {
             "10:00 AM · Competencia de velocidad",
             "10:00 AM · Competencia de receptores",
             "11:00 AM · Jonrón Derby",
-            "1:00 PM · Juego de Estrellas: Cordilleranos vs. Costaneros",
+            "1:30 PM · Juego de Estrellas: Cordilleranos vs. Costaneros",
             "3:30 PM · Juego de Bienvenida: Padres vs. Piratas"
           ]
         },
@@ -645,7 +744,7 @@ window.SITIO = {
         },
         {
           "t": "p",
-          "x": "A la 1 de la tarde, los mejores de la Copa se dividen en dos selecciones de 14 jugadores. Los Cordilleranos reúnen a Pumas de Salamanca, Máster Pumas, Bombarderos de Illapel, Guaros de San Felipe y Los Andes. Los Costaneros, a Atléticos del Caribe, Blessed Barber, Litoral Maitencillo, Pandas de Quillota y Bravos de La Calera."
+          "x": "A la 1:30 de la tarde, los mejores de la Copa se dividen en dos selecciones. Los Cordilleranos (19 convocados) reúnen a Pumas de Salamanca, Máster Pumas, Bombarderos de Illapel y Guaros de San Felipe. Los Costaneros (22), a Atléticos del Caribe, Blessed Barber's, Litoral Maitencillo, Pandas de Quillota y Bravos de La Calera. La nómina completa está en la convocatoria oficial."
         },
         {
           "t": "h",
@@ -1567,6 +1666,7 @@ window.SITIO = {
       "fecha": "2026-11-25",
       "portada": "assets/noticias/juego-estrellas-portada.jpg",
       "bloques": [
+        {"t": "cita", "x": "Actualización 11 de diciembre: esta primera nómina fue reemplazada por la convocatoria oficial ampliada del Juego de Estrellas 2026, con 19 Cordilleranos y 22 Costaneros."},
         {
           "t": "p",
           "x": "Los mejores de la Copa City 9 se verán las caras en un mismo diamante. El domingo 13 de diciembre, en el Estadio La Ligua Park, se jugará el Juego de Estrellas de la Copa de las 9 ciudades, con dos selecciones armadas según la ubicación de cada club: los Cordilleranos, de los valles que miran a la cordillera de los Andes, y los Costaneros, de las ciudades más cercanas al océano Pacífico. Esa misma jornada se realizará el Jonrón Derby."
