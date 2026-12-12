@@ -380,8 +380,7 @@ window.SITIO = {
     jornada: "Semifinales",
     fecha: "2026-12-06",
     slides: [
-      {"tag": "Juego de Estrellas · 13 de diciembre", "img": "assets/noticias/je2026-convocatoria-slide.jpg", "pos": "50% 20%", "alt": "Convocatoria oficial del Juego de Estrellas 2026: Cordilleranos contra Costaneros", "titulo": "Convocatoria oficial: 41 estrellas", "bajada": "19 Cordilleranos y 22 Costaneros este domingo en La Ligua Park. Competencias 10:00 AM, Juego de Estrellas 1:30 PM. Hay pronóstico de lluvia: la jornada podría aplazarse.", "corto": "Juego de Estrellas: la convocatoria", "link": "#articulo-convocatoria-juego-de-estrellas-2026"},
-      {"tag": "Juego de Estrellas · 13 de diciembre", "img": "assets/noticias/je2026-portada.jpg", "pos": "50% 20%", "alt": "Juego de Estrellas 2026 de la Copa City 9", "titulo": "Juego de Estrellas 2026", "bajada": "Velocidad, receptores, Jonrón Derby, Cordilleranos vs. Costaneros y Padres vs. Piratas. Domingo 13 de diciembre desde las 10:00 AM.", "corto": "Juego de Estrellas: el programa", "link": "#articulo-juego-de-estrellas-2026-programa"},
+      {"tag": "Comunicado oficial", "img": "assets/noticias/je2026-suspendido-slide.jpg", "pos": "50% 20%", "alt": "Juego de Estrellas 2026 suspendido", "titulo": "Suspendido el Juego de Estrellas", "bajada": "La jornada de mañana domingo 13 de diciembre en La Ligua Park se suspende por la poca confirmación de peloteros y el pronóstico de lluvia. Nueva fecha por confirmar.", "corto": "Juego de Estrellas: suspendido", "link": "#articulo-juego-de-estrellas-2026-suspendido"},
       {"tag": "La gran final · 20 de diciembre", "img": "assets/noticias/final-pumas-bombarderos-portada.jpg", "pos": "50% 40%", "alt": "Pumas de Salamanca y Bombarderos de Illapel frente al trono de la Copa City 9", "titulo": "¡Habemus final! Pumas vs. Bombarderos", "bajada": "Pumas blanqueó 9-0 a Bravos y Bombarderos venció 10-4 a Blessed. El 20 de diciembre se corona el primer campeón de la Copa City 9.", "corto": "La final: Pumas vs. Bombarderos", "link": "#articulo-habemus-final-pumas-bombarderos"},
       {"tag": "Segunda edición · Inscripciones abiertas", "img": "assets/noticias/ed2-panorama-portada.jpg", "pos": "20% 50%", "alt": "Equipos candidatos a la segunda edición de la Copa City 9", "titulo": "¿Quién se anota?", "bajada": "Ocho clubes en la lista preliminar y cuatro tocando la puerta. La segunda edición arranca el 10 de enero. Inscripciones: +56 9 7554 3196.", "corto": "Segunda edición: ¿quién se anota?", "link": "#articulo-ed2-panorama-quien-se-anota"},
       {"tag": "Evento especial · 13 de diciembre", "img": "assets/noticias/jonron-derby-portada.jpg", "pos": "left center", "alt": "Los 10 cañoneros del Jonrón Derby de la Copa City 9", "titulo": "Jonrón Derby: los 10 cañoneros", "bajada": "José Rojas, Carlos Gabriel, Cristian Toro, Maikol Matheus y Carlos Javier encabezan la lista. El duelo de cuadrangulares será el domingo 13 de diciembre.", "corto": "Jonrón Derby: los 10 elegidos", "link": "#articulo-jonron-derby-10-canoneros"},
@@ -565,6 +564,41 @@ window.SITIO = {
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
     {
+      "id": "juego-de-estrellas-2026-suspendido",
+      "tipo": "noticia",
+      "titulo": "Suspendido el Juego de Estrellas 2026 de la Copa City 9",
+      "bajada": "La jornada de este domingo 13 de diciembre en La Ligua Park queda suspendida por la poca confirmación de peloteros y el pronóstico de lluvia. La nueva fecha está por confirmar.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-12",
+      "portada": "assets/noticias/je2026-suspendido.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "La Liga de La Ligua informa que la jornada del Juego de Estrellas 2026, programada para mañana domingo 13 de diciembre en el Estadio La Ligua Park, queda suspendida. La suspensión alcanza a todas las actividades del día: las competencias de habilidad de las 10:00 AM (velocidad, receptores y Jonrón Derby), el Juego de Estrellas entre Cordilleranos y Costaneros y el Juego de Bienvenida entre Padres y Piratas."
+        },
+        {
+          "t": "h",
+          "x": "Por qué se suspende"
+        },
+        {
+          "t": "p",
+          "x": "La decisión obedece a la poca confirmación de peloteros convocados, sumada al estado del clima: hay pronóstico de lluvia para mañana."
+        },
+        {
+          "t": "h",
+          "x": "Nueva fecha por confirmar"
+        },
+        {
+          "t": "p",
+          "x": "La nueva fecha se informará por las redes de la liga (@ligadesoftbol_laligua) y en esta página. La convocatoria oficial de 41 jugadores sigue publicada en la sección Noticias."
+        },
+        {
+          "t": "p",
+          "x": "Agradecemos a los peloteros, delegados y fanáticos por su comprensión."
+        }
+      ]
+    },
+    {
       "id": "convocatoria-juego-de-estrellas-2026",
       "tipo": "noticia",
       "titulo": "Convocatoria oficial del Juego de Estrellas 2026: 41 estrellas para Cordilleranos y Costaneros",
@@ -573,6 +607,7 @@ window.SITIO = {
       "fecha": "2026-12-11",
       "portada": "assets/noticias/je2026-convocatoria-portada.jpg",
       "bloques": [
+        {"t": "cita", "x": "Actualización 12 de diciembre: la jornada del domingo 13 de diciembre fue suspendida por la poca confirmación de peloteros y el pronóstico de lluvia. La nueva fecha está por confirmar."},
         {
           "t": "cita",
           "x": "Atención: hay pronóstico de lluvia para el fin de semana. Si el clima no lo permite, la jornada del domingo podría aplazarse. Cualquier cambio se informará por las redes de la liga."
@@ -671,6 +706,7 @@ window.SITIO = {
       "fecha": "2026-12-07",
       "portada": "assets/noticias/je2026-portada.jpg",
       "bloques": [
+        {"t": "cita", "x": "Actualización 12 de diciembre: la jornada del domingo 13 de diciembre fue suspendida por la poca confirmación de peloteros y el pronóstico de lluvia. La nueva fecha está por confirmar."},
         {"t": "cita", "x": "Actualización 11 de diciembre: el Juego de Estrellas se juega a la 1:30 PM. Ya está publicada la convocatoria oficial con los 41 jugadores. Hay pronóstico de lluvia y la jornada podría aplazarse."},
         {
           "t": "p",
