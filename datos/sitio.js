@@ -377,9 +377,10 @@ window.SITIO = {
   patrocinadores: [],
 
   portada: {
-    jornada: "Semifinales",
-    fecha: "2026-12-06",
+    jornada: "Jornada final",
+    fecha: "2026-12-20",
     slides: [
+      {"tag": "Jornada final · Domingo 20 de diciembre", "img": "assets/noticias/jornada-final-portada.jpg", "pos": "50% 50%", "alt": "Programa de la jornada final de la Copa City 9", "titulo": "Jornada final: horarios", "bajada": "11:00 AM Blessed vs. Bravos (3er lugar) · 1:00 PM Pumas vs. Bombarderos (gran final) · 3:00 PM Pandas vs. Guaros (Consolación).", "corto": "Jornada final: los horarios", "link": "#articulo-jornada-final-20-diciembre"},
       {"tag": "Comunicado oficial", "img": "assets/noticias/je2026-suspendido-slide.jpg", "pos": "50% 20%", "alt": "Juego de Estrellas 2026 suspendido", "titulo": "Suspendido el Juego de Estrellas", "bajada": "La jornada de mañana domingo 13 de diciembre en La Ligua Park se suspende por la poca confirmación de peloteros y el pronóstico de lluvia. Nueva fecha por confirmar.", "corto": "Juego de Estrellas: suspendido", "link": "#articulo-juego-de-estrellas-2026-suspendido"},
       {"tag": "La gran final · 20 de diciembre", "img": "assets/noticias/final-pumas-bombarderos-portada.jpg", "pos": "50% 40%", "alt": "Pumas de Salamanca y Bombarderos de Illapel frente al trono de la Copa City 9", "titulo": "¡Habemus final! Pumas vs. Bombarderos", "bajada": "Pumas blanqueó 9-0 a Bravos y Bombarderos venció 10-4 a Blessed. El 20 de diciembre se corona el primer campeón de la Copa City 9.", "corto": "La final: Pumas vs. Bombarderos", "link": "#articulo-habemus-final-pumas-bombarderos"},
       {"tag": "Segunda edición · Inscripciones abiertas", "img": "assets/noticias/ed2-panorama-portada.jpg", "pos": "20% 50%", "alt": "Equipos candidatos a la segunda edición de la Copa City 9", "titulo": "¿Quién se anota?", "bajada": "Ocho clubes en la lista preliminar y cuatro tocando la puerta. La segunda edición arranca el 10 de enero. Inscripciones: +56 9 7554 3196.", "corto": "Segunda edición: ¿quién se anota?", "link": "#articulo-ed2-panorama-quien-se-anota"},
@@ -563,6 +564,116 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "jornada-final-20-diciembre",
+      "tipo": "noticia",
+      "titulo": "Jornada final de la Copa City 9: horarios y todo lo que hay que saber del domingo 20 de diciembre",
+      "bajada": "Tres juegos y tres trofeos en La Ligua Park: Blessed Barber vs. Bravos por el tercer lugar a las 11:00 AM, la gran final entre Pumas de Salamanca y Bombarderos de Illapel a la 1:00 PM, y Pandas vs. Guaros por la Copa de Consolación a las 3:00 PM.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-14",
+      "portada": "assets/noticias/jornada-final-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Llegó el día. Después de 45 juegos de fase regular y una intensa jornada de semifinales, la primera edición de la Copa City 9 se define el domingo 20 de diciembre en el Estadio La Ligua Park. Tres juegos, tres trofeos y una sola jornada para coronar a los mejores de la Copa de las 9 ciudades."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-flyer-jornada.jpg",
+          "pie": "El programa de la jornada final del domingo 20 de diciembre"
+        },
+        {
+          "t": "h",
+          "x": "El programa"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "11:00 AM · Juego por el 3er lugar: Blessed Barber vs. Bravos de La Calera",
+            "1:00 PM · Gran final del Campeonato: Pumas de Salamanca vs. Bombarderos de Illapel",
+            "3:00 PM · Final de la Copa de Consolación: Pandas de Quillota vs. Guaros de San Felipe"
+          ]
+        },
+        {
+          "t": "h",
+          "x": "11:00 AM · Juego por el 3er lugar: Blessed Barber vs. Bravos de La Calera"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-flyer-3er-lugar.jpg",
+          "pie": "Juego 1: Blessed Barber contra Bravos de La Calera, a las 11:00 AM"
+        },
+        {
+          "t": "p",
+          "x": "La jornada abre con dos equipos que merecían estar más arriba. Blessed Barber fue el líder de la fase regular, con 24 puntos y la defensa menos batida del torneo, pero cayó 10 a 4 ante Bombarderos en la semifinal. Bravos de La Calera terminó tercero con el cañón de Carlos Javier, líder de impulsadas de la Copa, pero se encontró en la semifinal con el brazo de Antonio Olivares. Ninguno de los dos querrá irse a casa sin un trofeo: el tercer lugar también se celebra."
+        },
+        {
+          "t": "img",
+          "id": "assets/galeria/cc9-12.jpg",
+          "pie": "Blessed Barber y Pumas, rivales durante la temporada"
+        },
+        {
+          "t": "h",
+          "x": "1:00 PM · La gran final: Pumas de Salamanca vs. Bombarderos de Illapel"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-flyer-gran-final.jpg",
+          "pie": "Juego 2: la gran final entre Pumas de Salamanca y Bombarderos de Illapel, a la 1:00 PM"
+        },
+        {
+          "t": "p",
+          "x": "El plato fuerte. Pumas de Salamanca llega tras blanquear 9 a 0 a Bravos con una actuación histórica de Antonio Olivares, 13 ponches desde la lomita. Bombarderos de Illapel viene de despachar 10 a 4 a Blessed Barber con Kennedy Infante como figura. Es la revancha de la final de hace dos torneos, cuando Illapel barrió a Pumas en una serie al mejor de tres."
+        },
+        {
+          "t": "p",
+          "x": "Se enfrentan dos estilos: la mejor ofensiva de la Copa, la de Pumas, con 113 carreras en la fase regular, contra la sólida defensa de Bombarderos, que además cuenta con Roberto Cubillán al bate y Sergio González, el lanzador con más victorias del torneo. Y con un condimento especial: varios jugadores de Bombarderos vistieron alguna vez la camiseta de Pumas. Si gana Illapel, suma su segundo título; si gana Pumas, celebra el octavo de su historia."
+        },
+        {
+          "t": "h",
+          "x": "3:00 PM · Final de la Copa de Consolación: Pandas de Quillota vs. Guaros de San Felipe"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-flyer-consolacion.jpg",
+          "pie": "Juego 3: Pandas de Quillota contra Guaros de San Felipe, a las 3:00 PM"
+        },
+        {
+          "t": "p",
+          "x": "La jornada cierra con la final de la Copa de Consolación. Pandas de Quillota llega con Alfonso Burgos, el jugador más valioso de la temporada y líder de hits del torneo. Enfrente estará el doble campeón Guaros de San Felipe, que anotó 112 carreras en la fase regular, la segunda ofensiva más productiva de la Copa. Poder contra poder para despedir la temporada."
+        },
+        {
+          "t": "h",
+          "x": "Una fiesta para toda la familia"
+        },
+        {
+          "t": "img",
+          "id": "assets/galeria/cc9-13.jpg",
+          "pie": "La familia, siempre presente en La Ligua Park"
+        },
+        {
+          "t": "p",
+          "x": "La Copa City 9 nació para que locales y extranjeros compartan el diamante cada domingo, y la jornada final es la mejor oportunidad para vivirlo. Trae a tu familia, lleva los colores de tu equipo y acompaña a los ocho finalistas en el cierre de la primera edición de la Copa de las 9 ciudades."
+        },
+        {
+          "t": "h",
+          "x": "Cómo vivir la jornada"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "📍 Estadio La Ligua Park",
+            "📅 Domingo 20 de diciembre, desde las 11:00 AM",
+            "📺 En vivo por @ligadelaligua y @mignerentodo",
+            "📊 Resultados al momento en copa-city-9.vercel.app"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "¡Te esperamos! Uno de ellos levantará la primera Copa City 9."
+        }
+      ]
+    },
     {
       "id": "juego-de-estrellas-2026-suspendido",
       "tipo": "noticia",
@@ -909,7 +1020,7 @@ window.SITIO = {
         {
           "t": "lista",
           "items": [
-            "📅 Domingo 20 de diciembre (horarios por confirmar)",
+            "📅 Domingo 20 de diciembre: 3er lugar a las 11:00 AM (Blessed Barber vs. Bravos), gran final a la 1:00 PM y Consolación a las 3:00 PM",
             "📍 Estadio La Ligua Park",
             "🏆 Final de la Copa City 9: Pumas de Salamanca vs. Bombarderos de Illapel",
             "🥈 Final de la Copa de Consolación: Pandas de Quillota vs. Guaros de San Felipe",
