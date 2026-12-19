@@ -380,6 +380,7 @@ window.SITIO = {
     jornada: "Jornada final",
     fecha: "2026-12-20",
     slides: [
+      {"tag": "Editorial", "img": "assets/noticias/editorial-para-jugar-tambien-hay-que-pagar-vertical.jpg", "pos": "50% 0%", "alt": "Editorial: Para jugar también hay que pagar", "titulo": "Para jugar también hay que pagar", "bajada": "El compromiso del pelotero va más allá del diamante: inscripción, arbitraje, pelotas y uniformes son responsabilidad de todos.", "corto": "Editorial: Para jugar hay que pagar", "link": "#articulo-editorial-para-jugar-tambien-hay-que-pagar"},
       {"tag": "En vivo · YouTube", "img": "assets/noticias/jornada-final-youtube-vertical.jpg", "pos": "50% 0%", "alt": "La jornada final de la Copa City 9 en vivo por YouTube", "titulo": "La final, en vivo por YouTube", "bajada": "Los tres juegos del domingo 20 en directo por el canal Migner En Todo (@MignerEnTodo), desde las 11:00 AM.", "corto": "La final en vivo por YouTube", "link": "#articulo-jornada-final-en-vivo-youtube"},
       {"tag": "Jornada final · Domingo 20 de diciembre", "img": "assets/noticias/jornada-final-portada.jpg", "pos": "50% 50%", "alt": "Programa de la jornada final de la Copa City 9", "titulo": "Jornada final: horarios", "bajada": "11:00 AM Blessed vs. Bravos (3er lugar) · 1:00 PM Pumas vs. Bombarderos (gran final) · 3:00 PM Pandas vs. Guaros (Consolación).", "corto": "Jornada final: los horarios", "link": "#articulo-jornada-final-20-diciembre"},
       {"tag": "Comunicado oficial", "img": "assets/noticias/je2026-suspendido-slide.jpg", "pos": "50% 20%", "alt": "Juego de Estrellas 2026 suspendido", "titulo": "Suspendido el Juego de Estrellas", "bajada": "La jornada de mañana domingo 13 de diciembre en La Ligua Park se suspende por la poca confirmación de peloteros y el pronóstico de lluvia. Nueva fecha por confirmar.", "corto": "Juego de Estrellas: suspendido", "link": "#articulo-juego-de-estrellas-2026-suspendido"},
@@ -565,6 +566,135 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "editorial-para-jugar-tambien-hay-que-pagar",
+      "tipo": "noticia",
+      "titulo": "Editorial: Para jugar también hay que pagar",
+      "bajada": "Inscribirse en un torneo es dar el nombre, la imagen y la palabra. Un pelotero respetado no solo cumple en el terreno, también cumple con las responsabilidades económicas del equipo: el que no paga deja solo a su manager y pone en riesgo los premios que la liga ofrece a todos.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-19",
+      "portada": "assets/noticias/editorial-para-jugar-tambien-hay-que-pagar.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Cada vez que un jugador firma una planilla de inscripción, entrega mucho más que sus datos. Pone su nombre, su imagen, su documento y, sobre todo, su palabra. Con esa firma le dice a su manager, a sus compañeros y a la liga: «cuenten conmigo». Y esa frase, en el sóftbol, no se cumple solo con llegar el domingo con el guante y el bate."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/editorial-directiva-sacando-cuentas.jpg",
+          "pie": "Una escena que se repite más de lo que debería: la directiva sacando cuentas que no cuadran"
+        },
+        {
+          "t": "h",
+          "x": "Lo que no se ve desde las gradas"
+        },
+        {
+          "t": "p",
+          "x": "Detrás de cada juego hay cuentas. La inscripción del equipo, el pago de los árbitros, las pelotas, los uniformes. Nada de eso cae del cielo. Un torneo funciona porque cada club cumple, y cada club cumple porque cada uno de sus peloteros pone su parte. Cuando uno solo falla, el engranaje completo empieza a crujir."
+        },
+        {
+          "t": "h",
+          "x": "El manager no es un cajero automático"
+        },
+        {
+          "t": "p",
+          "x": "Todos conocemos la historia. Cuando hay que jugar, nadie falta. Pero cuando llega el momento de pagar la inscripción, algunos se hacen los oídos sordos. Cuando toca el arbitraje, desaparecen. Cuando hay que comprar pelotas o encargar uniformes, el mensaje queda en «visto». Y al final, quien termina poniendo de su bolsillo, persiguiendo a sus compañeros y dando explicaciones a la liga es siempre el mismo: el manager o el delegado del equipo."
+        },
+        {
+          "t": "p",
+          "x": "Eso no es justo. El manager está para dirigir, para armar el lineup, para decidir el cambio de lanzador en el momento justo. No para cargar solo con lo que es responsabilidad de veinte."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/editorial-libreta-delegado.jpg",
+          "pie": "La libreta del delegado: la que ningún manager debería llenar solo"
+        },
+        {
+          "t": "h",
+          "x": "Cuando queda mal uno, quedan mal todos"
+        },
+        {
+          "t": "p",
+          "x": "Lo que muchos no ven es el efecto dominó. El jugador que no paga deja mal a su manager. El manager que no puede cumplir deja mal a su equipo. El equipo que debe deja mal al torneo, a la liga y a los demás clubes, que sí hicieron el esfuerzo y pagaron a tiempo. Los árbitros tienen que cobrar, los compromisos de la competición tienen fecha y la confianza que tanto cuesta construir se pierde en un fin de semana."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/editorial-efecto-domino.jpg",
+          "pie": "El efecto dominó: del jugador a la liga completa"
+        },
+        {
+          "t": "h",
+          "x": "Equipo que no paga, equipo que perjudica los premios"
+        },
+        {
+          "t": "p",
+          "x": "Hay una consecuencia que pocos tienen en cuenta al momento de atrasarse: los premios. Lo que la liga ofrece a campeones, finalistas y jugadores destacados se financia con el aporte de todos los equipos. Equipo que no paga, equipo que perjudica el pago de esos premios. Y el daño no recae solo en la directiva. Lo sufre el campeón que se ganó su trofeo en el diamante, el jugador más valioso, el líder de bateo y cada pelotero que dio lo mejor durante la temporada y merece ser reconocido como corresponde."
+        },
+        {
+          "t": "h",
+          "x": "Una mano tendida que no se puede soltar"
+        },
+        {
+          "t": "p",
+          "x": "La Copa City 9 nació con una ambición: crecer. Con la idea de sumar más clubes, ofrecer un mejor espectáculo y una competencia más pareja, la liga dio varias concesiones a los equipos, entre ellas la posibilidad de pagar por partes. Fue una mano tendida para que nadie se quedara afuera por un tema económico."
+        },
+        {
+          "t": "p",
+          "x": "Lamentablemente, algunos equipos se atrasaron en sus pagos, y ese atraso perjudica notoriamente a la competición. Al día de hoy, sábado 19 de diciembre, la liga sigue a la espera de pagos pendientes para poder cumplir con los premios de la jornada final de mañana, domingo 20 de diciembre. No es la manera en que queremos cerrar una temporada que ha sido histórica dentro del terreno de juego."
+        },
+        {
+          "t": "p",
+          "x": "La flexibilidad solo funciona cuando hay compromiso. Si cada club honra lo que acordó, la Copa podrá seguir creciendo con las mismas facilidades. Si no, obliga a repensarlas, y terminan pagando también los que siempre cumplieron."
+        },
+        {
+          "t": "h",
+          "x": "Qué es ser un pelotero caballo"
+        },
+        {
+          "t": "p",
+          "x": "Un pelotero caballo, un pelotero respetado, es aquel que no solo destaca en el terreno por sus números, por ser un buen fildeador o un bateador importante. También es el que cumple con sus responsabilidades económicas con el equipo, con su manager y con el torneo. Un caballero dentro y fuera del campo. En concreto:"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Pagar la inscripción a tiempo, sin que el manager tenga que perseguirte.",
+            "Aportar tu parte del arbitraje en cada jornada.",
+            "Colaborar con las pelotas y el uniforme del equipo.",
+            "Si tienes un problema, avisarlo con tiempo en lugar de desaparecer.",
+            "Tratar al manager y al delegado como compañeros, no como cobradores."
+          ]
+        },
+        {
+          "t": "cita",
+          "x": "Ser un caballero dentro y fuera del campo no es solo jugar bien: es cumplir con tu palabra, también cuando hay que poner la mano en el bolsillo."
+        },
+        {
+          "t": "h",
+          "x": "Antes de firmar, piénsalo"
+        },
+        {
+          "t": "p",
+          "x": "Lo ideal es que cada pelotero tenga esto bien claro antes de asumir el compromiso de jugar en un equipo. Si sabes que no vas a poder pagar, conversa con tu manager desde el principio. Cuando hay honestidad, casi siempre aparece una solución. Lo que daña de verdad es el silencio."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/editorial-una-sola-cadena.jpg",
+          "pie": "Diez equipos, una sola cadena: cumplir es cosa de todos"
+        },
+        {
+          "t": "p",
+          "x": "Las cuentas claras conservan la amistad, y también los torneos. La Copa City 9 se construyó con el esfuerzo de muchos, y merece que cada uno de sus protagonistas esté a la altura, en el diamante y fuera de él."
+        },
+        {
+          "t": "p",
+          "x": "Porque, al final del día, para jugar también hay que pagar."
+        },
+        {
+          "t": "p",
+          "x": "Migner Acosta Yánez, presidente de la Liga de La Ligua"
+        }
+      ]
+    },
     {
       "id": "jornada-final-en-vivo-youtube",
       "tipo": "noticia",
