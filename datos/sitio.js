@@ -380,6 +380,7 @@ window.SITIO = {
     jornada: "Jornada final",
     fecha: "2026-12-20",
     slides: [
+      {"tag": "En vivo · YouTube", "img": "assets/noticias/jornada-final-youtube-vertical.jpg", "pos": "50% 0%", "alt": "La jornada final de la Copa City 9 en vivo por YouTube", "titulo": "La final, en vivo por YouTube", "bajada": "Los tres juegos del domingo 20 en directo por el canal Migner En Todo (@MignerEnTodo), desde las 11:00 AM.", "corto": "La final en vivo por YouTube", "link": "#articulo-jornada-final-en-vivo-youtube"},
       {"tag": "Jornada final · Domingo 20 de diciembre", "img": "assets/noticias/jornada-final-portada.jpg", "pos": "50% 50%", "alt": "Programa de la jornada final de la Copa City 9", "titulo": "Jornada final: horarios", "bajada": "11:00 AM Blessed vs. Bravos (3er lugar) · 1:00 PM Pumas vs. Bombarderos (gran final) · 3:00 PM Pandas vs. Guaros (Consolación).", "corto": "Jornada final: los horarios", "link": "#articulo-jornada-final-20-diciembre"},
       {"tag": "Comunicado oficial", "img": "assets/noticias/je2026-suspendido-slide.jpg", "pos": "50% 20%", "alt": "Juego de Estrellas 2026 suspendido", "titulo": "Suspendido el Juego de Estrellas", "bajada": "La jornada de mañana domingo 13 de diciembre en La Ligua Park se suspende por la poca confirmación de peloteros y el pronóstico de lluvia. Nueva fecha por confirmar.", "corto": "Juego de Estrellas: suspendido", "link": "#articulo-juego-de-estrellas-2026-suspendido"},
       {"tag": "La gran final · 20 de diciembre", "img": "assets/noticias/final-pumas-bombarderos-portada.jpg", "pos": "50% 40%", "alt": "Pumas de Salamanca y Bombarderos de Illapel frente al trono de la Copa City 9", "titulo": "¡Habemus final! Pumas vs. Bombarderos", "bajada": "Pumas blanqueó 9-0 a Bravos y Bombarderos venció 10-4 a Blessed. El 20 de diciembre se corona el primer campeón de la Copa City 9.", "corto": "La final: Pumas vs. Bombarderos", "link": "#articulo-habemus-final-pumas-bombarderos"},
@@ -564,6 +565,89 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "jornada-final-en-vivo-youtube",
+      "tipo": "noticia",
+      "titulo": "La jornada final de la Copa City 9, en vivo por YouTube en el canal Migner En Todo",
+      "bajada": "Los tres juegos del domingo 20 de diciembre se transmiten en directo por youtube.com/@MignerEnTodo: el 3er lugar a las 11:00 AM, la gran final Pumas vs. Bombarderos a la 1:00 PM y la final de Consolación a las 3:00 PM.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-18",
+      "portada": "assets/noticias/jornada-final-youtube.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Nadie se queda sin ver la definición de la Copa City 9. La jornada final de este domingo 20 de diciembre en el Estadio La Ligua Park se transmitirá en vivo, de principio a fin, por el canal de YouTube Migner En Todo (@MignerEnTodo). Los tres juegos del día irán en directo, desde el primer lanzamiento de las 11:00 AM hasta el último out de la tarde."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-youtube-flyer-jornada.jpg",
+          "pie": "La jornada final del domingo 20 de diciembre, en vivo por YouTube"
+        },
+        {
+          "t": "h",
+          "x": "Los tres juegos de la transmisión"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "11:00 AM · Juego por el 3er lugar: Blessed Barber vs. Bravos de La Calera",
+            "1:00 PM · Gran final del Campeonato: Pumas de Salamanca vs. Bombarderos de Illapel",
+            "3:00 PM · Final de la Copa de Consolación: Pandas de Quillota vs. Guaros de San Felipe"
+          ]
+        },
+        {
+          "t": "h",
+          "x": "Cómo ver la transmisión"
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Canal: Migner En Todo",
+            "Identificador: @MignerEnTodo",
+            "Enlace: youtube.com/@MignerEnTodo",
+            "Pestaña: En vivo",
+            "Desde las 11:00 AM del domingo 20 de diciembre"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Basta con buscar «Migner En Todo» en YouTube o escribir youtube.com/@MignerEnTodo en el navegador, entrar a la pestaña En vivo y esperar la señal. Te recomendamos suscribirte y activar la campanita para recibir el aviso apenas comience cada juego. Si te pierdes alguno, la transmisión queda guardada en el canal para verla de nuevo."
+        },
+        {
+          "t": "h",
+          "x": "Una casa conocida para el sóftbol de La Ligua"
+        },
+        {
+          "t": "p",
+          "x": "El canal acompaña a la liga desde el primer día. En su pestaña En vivo están la transmisión de la Jornada 1 de la Copa City 9, Máster Pumas vs. Atléticos, que ya supera las 300 reproducciones, y los juegos del Cuadrangular de Sóftbol en La Ligua, como Guaros vs. Máster Pumas y Pandas vs. Máster Pumas. Ahora le toca cerrar la temporada con la jornada más importante del año."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-youtube-flyer-gran-final.jpg",
+          "pie": "Pumas de Salamanca y Bombarderos de Illapel, por la corona de la Copa City 9"
+        },
+        {
+          "t": "h",
+          "x": "La gran final, en directo a la 1:00 PM"
+        },
+        {
+          "t": "p",
+          "x": "El plato fuerte llega a la 1:00 PM. Pumas de Salamanca, la ofensiva más productiva de la Copa, se mide con Bombarderos de Illapel, el equipo de la defensa sólida que eliminó al líder Blessed Barber en la semifinal. Es la revancha de la final de hace dos torneos, cuando Illapel barrió a Pumas en una serie al mejor de tres. Por la corona de la Copa City 9, y en vivo para todo Chile."
+        },
+        {
+          "t": "h",
+          "x": "Participa desde tu casa"
+        },
+        {
+          "t": "p",
+          "x": "Escribe en el chat de la transmisión, manda saludos a tu equipo y comparte el enlace con tu familia y amigos. La pestaña Comunidad del canal también está abierta para que los fanáticos publiquen sus fotos y comentarios de la jornada."
+        },
+        {
+          "t": "p",
+          "x": "¡El sóftbol se vive en La Ligua, y este domingo también en YouTube!"
+        }
+      ]
+    },
     {
       "id": "jornada-final-20-diciembre",
       "tipo": "noticia",
