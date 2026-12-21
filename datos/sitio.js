@@ -380,6 +380,7 @@ window.SITIO = {
     jornada: "Jornada final",
     fecha: "2026-12-20",
     slides: [
+      {"tag": "Gran final · Copa City 9", "img": "assets/noticias/final-cc9-portada-vertical.jpg", "pos": "50% 0%", "alt": "Pumas de Salamanca, campeón de la Copa City 9", "titulo": "¡Pumas, campeón de la Copa City 9!", "bajada": "13-5 sobre Bombarderos, tres jonrones al hilo en el séptimo y MVP compartido para Olivares y Munares.", "corto": "¡Pumas, campeón!", "link": "#articulo-final-copa-city-9-pumas-campeon"},
       {"tag": "Editorial", "img": "assets/noticias/editorial-para-jugar-tambien-hay-que-pagar-vertical.jpg", "pos": "50% 0%", "alt": "Editorial: Para jugar también hay que pagar", "titulo": "Para jugar también hay que pagar", "bajada": "El compromiso del pelotero va más allá del diamante: inscripción, arbitraje, pelotas y uniformes son responsabilidad de todos.", "corto": "Editorial: Para jugar hay que pagar", "link": "#articulo-editorial-para-jugar-tambien-hay-que-pagar"},
       {"tag": "En vivo · YouTube", "img": "assets/noticias/jornada-final-youtube-vertical.jpg", "pos": "50% 0%", "alt": "La jornada final de la Copa City 9 en vivo por YouTube", "titulo": "La final, en vivo por YouTube", "bajada": "Los tres juegos del domingo 20 en directo por el canal Migner En Todo (@MignerEnTodo), desde las 11:00 AM.", "corto": "La final en vivo por YouTube", "link": "#articulo-jornada-final-en-vivo-youtube"},
       {"tag": "Jornada final · Domingo 20 de diciembre", "img": "assets/noticias/jornada-final-portada.jpg", "pos": "50% 50%", "alt": "Programa de la jornada final de la Copa City 9", "titulo": "Jornada final: horarios", "bajada": "11:00 AM Blessed vs. Bravos (3er lugar) · 1:00 PM Pumas vs. Bombarderos (gran final) · 3:00 PM Pandas vs. Guaros (Consolación).", "corto": "Jornada final: los horarios", "link": "#articulo-jornada-final-20-diciembre"},
@@ -566,6 +567,232 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "final-copa-city-9-pumas-campeon",
+      "tipo": "noticia",
+      "equipo": "pumas",
+      "titulo": "¡Pumas reina en la Copa City 9! Tres jonrones al hilo y la octava estrella felina",
+      "bajada": "Pumas de Salamanca venció 13-5 a Bombarderos de Illapel en una gran final de alto voltaje en La Ligua Park. Antonio Olivares y David Munares, con dos cuadrangulares cada uno, compartieron el MVP, y el séptimo episodio quedó para la historia con el primer back-to-back-to-back de la liga.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-21",
+      "portada": "assets/noticias/final-cc9-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Hay tardes que se escriben con tinta dorada. El domingo 20 de diciembre, bajo el cielo de La Ligua Park, Pumas de Salamanca derrotó 13 carreras por 5 a Bombarderos de Illapel y se coronó campeón de la primera edición de la Copa City 9. Fue una final de alto voltaje, con polémica antes del primer lanzamiento, cuadrangulares de todos los colores y un cierre que ya forma parte de la historia de la liga: tres jonrones consecutivos que sellaron la octava estrella felina."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-equipo-campeon.jpg",
+          "pie": "Pumas de Salamanca, campeón de la primera edición de la Copa City 9"
+        },
+        {
+          "t": "h",
+          "x": "Dos historias, una sola corona"
+        },
+        {
+          "t": "p",
+          "x": "La final enfrentaba mucho más que a dos equipos. De un lado estaba Pumas de Salamanca, una organización que carga con siete títulos en la Liga del Choapa y en la Liga de Ovalle, además de un subcampeonato en La Ligua y un tercer lugar en la Liga de Cerro Navia, en Santiago. Del otro, Bombarderos de Illapel, un conjunto armado con peloteros de Caciques de Illapel, Cerveceros de Illapel y Astros del Choapa, e incluso con varios ex Pumas en su roster."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-bombarderos-lineup.jpg",
+          "pie": "Bombarderos de Illapel, formado en la línea antes de la gran final"
+        },
+        {
+          "t": "p",
+          "x": "Bombarderos llegaba a su cuarta final con un título en su historial, precisamente el que le ganó a Pumas hace dos torneos, y con dos subcampeonatos en sendas finales perdidas ante Guaros. Había cuentas pendientes y viejos compañeros frente a frente."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-lineup.jpg",
+          "pie": "Lineups sobre la mesa: la gran final se pone en marcha en el plato"
+        },
+        {
+          "t": "h",
+          "x": "La polémica antes del primer lanzamiento"
+        },
+        {
+          "t": "p",
+          "x": "Nada estuvo definido desde el primer episodio. Antes del primer pitcheo reapareció la vieja discusión: unos pedían que en la gran final se lanzara libre, en estilo 3/4; otros, que se mantuviera el picheo de frente, tipo modificado, como se había jugado durante toda la temporada. Al final se impuso la decisión arbitral de respetar el picheo de frente, tal como se lanzó desde el día uno del campeonato."
+        },
+        {
+          "t": "p",
+          "x": "La decisión cambió el tablero. Kennedy Infante, lanzador de picheo rápido tipo 3/4, tuvo que dejar la lomita en el mismo primer episodio y pasó a la segunda base, mientras Sergio González cambiaba la intermedia por el montículo."
+        },
+        {
+          "t": "h",
+          "x": "Los lineups de la final"
+        },
+        {
+          "t": "p",
+          "x": "Pumas de Salamanca: Cristian Toro (CF), Wilmer Borjas (2B), Daniel Romero (SS), David Munares (RF), Antonio Olivares (P), Julio Parra (C), Juan Chirinos (LF), Howard González (3B), Ronaly Vera (1B), Kelvin Boscán (BD) y Darío González (SF). En la banca: Migner Acosta, Jorge Aular, Accemed García, Daniel Carballo y Maldoni Rebollo."
+        },
+        {
+          "t": "p",
+          "x": "Bombarderos de Illapel: Pedro Torres (CF), Sergio González (2B y luego P), Ángel Parra (SS), Roberto Cubillán (C), Kennedy Infante (P y luego 2B), Jhorman Mata (LF), Franklin Tovar (RF), Daury Pérez (1B), Pablo Zárate (3B), Alejandro Mirelles (SF) y Jaime Zamora (BD). En la reserva: Alfredo Peres, Jhoan Arismendi, Lermit Quintero y Alexander Morales."
+        },
+        {
+          "t": "h",
+          "x": "Munares abre el fuego"
+        },
+        {
+          "t": "p",
+          "x": "Tras el sorteo para definir al home club, Pumas salió a batear primero y no perdió tiempo. En la primera entrada, David Munares conectó un cuadrangular de dos carreras para poner el 2 a 0 en la pizarra. Fue su cuarto jonrón en apenas su tercer juego con la camiseta felina, y una advertencia de lo que vendría."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-munares.jpg",
+          "pie": "David Munares, MVP compartido de la final: dos jonrones en la tarde más importante del año"
+        },
+        {
+          "t": "p",
+          "x": "Bombarderos no logró responder de inmediato. Pumas sumó otras dos rayitas en el segundo episodio y una más en el tercero para estirar la ventaja a 5 a 1, mientras Illapel descontaba de a poco."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-corredor.jpg",
+          "pie": "Pumas apretó el acelerador desde el primer episodio"
+        },
+        {
+          "t": "h",
+          "x": "Olivares: del bombín a la heroica"
+        },
+        {
+          "t": "p",
+          "x": "Antonio Olivares venía de firmar un juego casi perfecto ante Bravos de La Calera en la semifinal, pero esta vez no pudo lanzar como acostumbra y prácticamente se vio obligado a tirar bombín de frente. Aun así, los bateadores de Illapel no encontraron la fórmula para descifrarlo."
+        },
+        {
+          "t": "p",
+          "x": "Solo dos batazos rompieron el hechizo: un cuadrangular kilométrico del campocorto Ángel Parra y un jonrón de piernas del experimentado zurdo Jaime Zamora, ex Pumas. Bombarderos llegó a ponerse 7 a 4 tras el quinto episodio y 9 a 5 después del sexto, pero nunca pudo pasar al frente."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-bombarderos-corredor.jpg",
+          "pie": "Un corredor de Bombarderos se desliza en la intermedia, con Wilmer Borjas en la defensa"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-defensa.jpg",
+          "pie": "La defensa felina sostuvo la ventaja durante toda la tarde"
+        },
+        {
+          "t": "h",
+          "x": "Sergio González toma la pelota"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-bombarderos-monticulo.jpg",
+          "pie": "Reunión en el montículo de Bombarderos: Illapel buscó ajustar sobre la marcha"
+        },
+        {
+          "t": "p",
+          "x": "Con Infante fuera, la responsabilidad del montículo cayó en manos de Sergio González, el lanzador con más victorias del campeonato. Durante cinco episodios mantuvo a la artillería felina en siete carreras, y en el sexto Pumas le hizo dos más. Pero el séptimo le tenía preparada una página que nadie en La Ligua había visto."
+        },
+        {
+          "t": "h",
+          "x": "Séptimo episodio: ¡back-to-back-to-back!"
+        },
+        {
+          "t": "p",
+          "x": "Lo que pasó en el séptimo inning fue simplemente histórico. Tres bateadores de Pumas, tres swings, tres pelotas por encima de la cerca. Sergio González se convirtió en el primer lanzador de la Liga de La Ligua en recibir un back-to-back-to-back: tres cuadrangulares consecutivos en el corazón del lineup felino."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Daniel Romero, el estelar campocorto y Todos Estrellas de la liga, abrió la secuencia.",
+            "David Munares siguió con su segundo jonrón de la tarde.",
+            "Antonio Olivares, el mismo que lanzaba, cerró la tripleta con otro vuelacercas."
+          ]
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-tres-jonrones.jpg",
+          "pie": "Romero, Munares y Olivares: el primer back-to-back-to-back de la Liga de La Ligua"
+        },
+        {
+          "t": "cita",
+          "x": "Tres swings, tres jonrones y una página nueva en la historia de la Liga de La Ligua."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-celebracion.jpg",
+          "pie": "Choque de manos en el plato: así se celebraron los batazos felinos"
+        },
+        {
+          "t": "h",
+          "x": "13 a 5: la octava estrella"
+        },
+        {
+          "t": "p",
+          "x": "Ese séptimo episodio de cuatro carreras dejó la pizarra 13 a 5 y le dio a Pumas de Salamanca, con Antonio Olivares como lanzador ganador y Sergio González como perdedor, la octava estrella de su historia en torneos largos, ante el mismo rival que lo había dejado con las ganas hace dos torneos. Así se bajó el telón de la primera Copa City 9, en el escenario que todos querían ver."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-pizarra.jpg",
+          "pie": "La pizarra de la gran final, episodio por episodio"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-bateria.jpg",
+          "pie": "Batería felina: complicidad hasta el último out"
+        },
+        {
+          "t": "h",
+          "x": "MVP compartido: Olivares y Munares"
+        },
+        {
+          "t": "p",
+          "x": "El premio al jugador más valioso de la final quedó repartido entre dos héroes."
+        },
+        {
+          "t": "lista",
+          "items": [
+            "Antonio Olivares: dos jonrones, tres carreras impulsadas y siete innings lanzados como lanzador ganador.",
+            "David Munares: dos cuadrangulares, el primero para adelantar a Pumas en el marcador y el segundo dentro de la tripleta histórica del séptimo."
+          ]
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-mvp.jpg",
+          "pie": "Antonio Olivares y David Munares, MVP compartido de la gran final"
+        },
+        {
+          "t": "h",
+          "x": "Bombarderos, un rival competitivo"
+        },
+        {
+          "t": "p",
+          "x": "Bombarderos de Illapel es un equipo competitivo, que ha sabido mezclar oportunidad con un poco de suerte para llegar a donde llegó. La efusividad de algunos de sus jugadores le ha servido para lograr objetivos, y en otras ocasiones le ha jugado en contra. Esta vez se queda con el segundo lugar, el tercero en los torneos disputados en La Ligua."
+        },
+        {
+          "t": "h",
+          "x": "La premiación, en la inauguración"
+        },
+        {
+          "t": "p",
+          "x": "Como ocurre en muchas ligas, la premiación de la Copa City 9 se realizará en la inauguración del próximo torneo, si se concretan los acuerdos para organizarlo nuevamente."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-familia.jpg",
+          "pie": "La celebración también fue en familia"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/final-cc9-trofeo.jpg",
+          "pie": "La familia felina celebra con el trofeo de campeón"
+        },
+        {
+          "t": "p",
+          "x": "Felicitaciones a los campeones Pumas de Salamanca, y un reconocimiento a Bombarderos de Illapel por su tercer segundo lugar en los torneos realizados en La Ligua. Gracias a los equipos, a los árbitros, a las familias y a todos los fanáticos que hicieron de esta primera Copa City 9 una fiesta. ¡El sóftbol se vive en La Ligua!"
+        },
+        {
+          "t": "p",
+          "x": "Fotografías: @jdfotografias_94 en Instagram."
+        }
+      ]
+    },
     {
       "id": "editorial-para-jugar-tambien-hay-que-pagar",
       "tipo": "noticia",

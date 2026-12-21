@@ -1,5 +1,6 @@
 /* Miniaturas livianas (1200x630) que usan los enlaces para compartir. Las genera Claude en assets/compartir/. */
 module.exports = [
+ "final-cc9-portada.jpg",
  "editorial-para-jugar-tambien-hay-que-pagar.jpg",
  "jornada-final-youtube.jpg",
  "jornada-final-portada.jpg",
