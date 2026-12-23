@@ -380,6 +380,7 @@ window.SITIO = {
     jornada: "Jornada final",
     fecha: "2026-12-20",
     slides: [
+      {"tag": "La historia felina", "img": "assets/noticias/pumas-una-familia-vertical.jpg", "pos": "50% 0%", "alt": "Pumas, una familia", "titulo": "Pumas, una familia", "bajada": "De un bate y cinco pelotas usadas a la octava estrella: la historia del campeón de la Copa City 9, contada por su fundador.", "corto": "Pumas, una familia", "link": "#articulo-pumas-una-familia"},
       {"tag": "Gran final · Copa City 9", "img": "assets/noticias/final-cc9-portada-vertical.jpg", "pos": "50% 0%", "alt": "Pumas de Salamanca, campeón de la Copa City 9", "titulo": "¡Pumas, campeón de la Copa City 9!", "bajada": "13-5 sobre Bombarderos, tres jonrones al hilo en el séptimo y MVP compartido para Olivares y Munares.", "corto": "¡Pumas, campeón!", "link": "#articulo-final-copa-city-9-pumas-campeon"},
       {"tag": "Editorial", "img": "assets/noticias/editorial-para-jugar-tambien-hay-que-pagar-vertical.jpg", "pos": "50% 0%", "alt": "Editorial: Para jugar también hay que pagar", "titulo": "Para jugar también hay que pagar", "bajada": "El compromiso del pelotero va más allá del diamante: inscripción, arbitraje, pelotas y uniformes son responsabilidad de todos.", "corto": "Editorial: Para jugar hay que pagar", "link": "#articulo-editorial-para-jugar-tambien-hay-que-pagar"},
       {"tag": "En vivo · YouTube", "img": "assets/noticias/jornada-final-youtube-vertical.jpg", "pos": "50% 0%", "alt": "La jornada final de la Copa City 9 en vivo por YouTube", "titulo": "La final, en vivo por YouTube", "bajada": "Los tres juegos del domingo 20 en directo por el canal Migner En Todo (@MignerEnTodo), desde las 11:00 AM.", "corto": "La final en vivo por YouTube", "link": "#articulo-jornada-final-en-vivo-youtube"},
@@ -567,6 +568,274 @@ window.SITIO = {
   /* Publicaciones preparadas con Claude (se suman a las del panel; las del panel mandan).
      Formato igual al del panel. Las fotos van en assets/noticias/. */
   publicaciones: [
+    {
+      "id": "pumas-una-familia",
+      "tipo": "noticia",
+      "equipo": "pumas",
+      "titulo": "Pumas, una familia: la historia detrás de la octava estrella",
+      "bajada": "Migner Acosta, fundador de Pumas de Salamanca y hoy presidente de la Liga de La Ligua, repasa la temporada del campeón de la Copa City 9: un equipo de amigos que tuvo que romperse para volver a nacer, y una historia hecha de migración, rivalidades y una octava estrella.",
+      "autor": "Migner Acosta",
+      "fecha": "2026-12-23",
+      "portada": "assets/noticias/pumas-una-familia-portada.jpg",
+      "bloques": [
+        {
+          "t": "p",
+          "x": "Escribo estas líneas como fundador de Pumas de Salamanca, no como presidente de la liga. Hay historias que no caben en una pizarra ni en una tabla de posiciones, y la de este equipo es una de ellas."
+        },
+        {
+          "t": "h",
+          "x": "Un bate, cinco pelotas y un guante"
+        },
+        {
+          "t": "p",
+          "x": "Todo empezó en 2018 con muy poco: un bate marca Easton, cinco pelotas usadas y un guante Tamanaco. Ese era todo el inventario de Pumas de Salamanca. No teníamos uniformes, ni estadio, ni patrocinantes. Teníamos ganas, la nostalgia de nuestra tierra y la certeza de que el sóftbol podía devolvernos un pedazo de lo que habíamos dejado atrás."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-old-primeros.jpg",
+          "pie": "Los primeros Pumas, con la camiseta roja y verde de los inicios"
+        },
+        {
+          "t": "p",
+          "x": "Pumas se parece mucho a las familias migrantes que lo fundaron: se separa, se dispersa, cambia de ciudad, pierde a algunos de los suyos y aun así vuelve a reunirse alrededor de la misma mesa. Esta temporada lo demostró. Para ganar la Copa City 9, Pumas primero tuvo que romperse."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-familia-choapa.jpg",
+          "pie": "Jugadores, esposas e hijos: Pumas siempre fue una sola familia"
+        },
+        {
+          "t": "h",
+          "x": "“¿Tú juegas sóftbol?”"
+        },
+        {
+          "t": "p",
+          "x": "Cuando llegué a Salamanca, mi segundo trabajo fue en la notaría de la ciudad. Cada vez que atendía a un cliente y notaba que era extranjero, le hacía la misma pregunta: “¿Tú juegas sóftbol?”. Así, entre trámites, firmas y timbres, fuimos encontrando a los primeros peloteros."
+        },
+        {
+          "t": "p",
+          "x": "De esa búsqueda nacieron los fundadores: Jeickson Sangronis, Howard González, mi hermano Ramsés Acosta, Maldoni Rebollo, Sergio González, Johandry Arismendi, hoy en Estados Unidos, excelente pelotero, mejor persona y capitán de los jardines de Pumas, el concejal Franco Cereijo, un chileno que vivió en Venezuela y entiende nuestra pasión como pocos, Víctor Alfonso Andrade y nuestro querido Enderson, que partió en un accidente de tránsito y a quien llevamos siempre con nosotros. Junto a ellos, muchos otros se pusieron la camiseta felina en esos primeros días."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-amigos-primeros.jpg",
+          "pie": "Amigos antes que compañeros de equipo"
+        },
+        {
+          "t": "h",
+          "x": "Un club de amigos"
+        },
+        {
+          "t": "p",
+          "x": "Pumas nació como eso: un club de amigos. Éramos los mismos que íbamos a todos los juegos, los mismos que coincidíamos en los cumpleaños de nuestros hijos, los mismos que bajábamos al río en verano y prendíamos el asado los fines de semana. Fuimos los mismos que en la pandemia nos reuníamos a escondidas solo para conversar, y los mismos que soñamos tantas cosas y padecimos tantas otras en la migración forzada venezolana."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-old-asado.jpg",
+          "pie": "Asados, ríos y cumpleaños: así se forjó la familia felina"
+        },
+        {
+          "t": "p",
+          "x": "Pero Pumas nunca fue solo venezolano. Por nuestro dugout pasaron peloteros de otras nacionalidades, como los dominicanos Jhonatan y Ricky “el Dominicano”, que fue el MVP de nuestro primer torneo. Hoy ambos viven en Estados Unidos, pero siguen siendo parte de esta historia."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-despues-del-juego.jpg",
+          "pie": "Después del juego, siempre juntos"
+        },
+        {
+          "t": "p",
+          "x": "Por Pumas pasó mucha gente. Y para entender a este equipo, y las rivalidades que tenemos hoy, hay que saber algo: muchos de los jugadores que hoy nos enfrentan alguna vez vistieron nuestra camiseta."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-old-amigos.jpg",
+          "pie": "Más que un equipo, un grupo de amigos"
+        },
+        {
+          "t": "h",
+          "x": "Capítulo aparte: Illapel, el rival de siempre"
+        },
+        {
+          "t": "p",
+          "x": "Desde sus inicios, Pumas tuvo un rival. En nuestros tres primeros títulos, el adversario fue Azulejos de Illapel, un gran equipo fundado por personas como Ronnie Girán, hoy en Estados Unidos, Alejandro Bravo, conocido por todos como “el Chivi”, Julio Polanco, Jaime Zamora, Alexi Hernández y John Benítez, entre otros grandes peloteros. A ese Azulejos tuvimos la fortuna de ganarle dos finales, ambas en suelo illapelino. Ahí comenzó la gran rivalidad entre los equipos de Illapel y Pumas de Salamanca."
+        },
+        {
+          "t": "p",
+          "x": "Con el tiempo aparecieron nuevos rivales: Cerveceros de Illapel y Astros del Choapa. Después surgió Caciques de Illapel, que reunió más y mejores jugadores. Y cuando iniciamos la travesía en la Liga de La Ligua, todos esos equipos se unieron en uno solo: Bombarderos de Illapel."
+        },
+        {
+          "t": "p",
+          "x": "Lo curioso de esta rivalidad es que se escribe con nombres conocidos. Jugadores emblemáticos de Azulejos, Astros y Caciques vistieron en algún momento la camiseta de Pumas: Jhorman Mata, Carlos Lizcano, Daury Pérez, Sergio González, Roberto Cubillán, Ángel Parra, Jhoan Arismendi, Jaime Zamora, el popular “Compa Cheo” y muchos otros. En el diamante somos rivales, pero fuera de él compartimos más historia de la que muchos imaginan."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-old-fundadores.jpg",
+          "pie": "De aquel primer Pumas, cuatro fundadores siguen en el equipo: Ramsés, Maldoni, Howard y Migner. Otros hoy juegan en Caciques o Astros, o viven en Estados Unidos"
+        },
+        {
+          "t": "p",
+          "x": "Con Bombarderos hemos librado grandes batallas, con juegos ganados y otros perdidos. En finales nos hemos encontrado dos veces. La primera, Bombarderos nos arrebató el título. La segunda, este 20 de diciembre en La Ligua Park, Pumas le devolvió la moneda."
+        },
+        {
+          "t": "h",
+          "x": "Más allá del Choapa"
+        },
+        {
+          "t": "p",
+          "x": "Pumas no se quedó en casa. Recorrió la Liga del Choapa y también la Liga de Ovalle, donde salió campeón en su única participación. Ha jugado innumerables cuadrangulares en La Serena, donde dejamos muy buenos amigos: Orientales de La Serena, Los Pandilleros, Cerveceros, Diamondbacks y tantos otros que nos recibieron como en casa."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-old-choapa-trofeo.jpg",
+          "pie": "Pumas en la Liga del Choapa: trofeo, mascota y la camiseta de Venezuela"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-old-liga-choapa.jpg",
+          "pie": "Jugadores y familias con la bandera de la Liga del Choapa, frente a la Municipalidad de Salamanca"
+        },
+        {
+          "t": "h",
+          "x": "Romperse para volver a nacer"
+        },
+        {
+          "t": "p",
+          "x": "En la Liga de La Ligua vivimos uno de los momentos más difíciles del club: cinco de nuestros peloteros habituales cambiaron de equipo. Dolió, no lo voy a negar. Pero también nos obligó a reinventarnos, y eso significó buscar jugadores en otras latitudes, en este caso en Santiago."
+        },
+        {
+          "t": "p",
+          "x": "Ese primer trabajo de búsqueda lo hicieron nuestros amigos Jorge Aular y Julio Parra, que habían llegado al equipo en el torneo en que Pumas terminó tercero en La Ligua. Aun así, perdimos aquella final ante Bombarderos por la ausencia de jugadores."
+        },
+        {
+          "t": "p",
+          "x": "Para seguir compitiendo nos fuimos al prestigioso torneo de la Liga de Cerro Navia. Allí fue clave nuestra figura insigne, Wilmer Borjas, que formaba parte de Pumas desde 2022 y que justo en ese tiempo se había ido a vivir a Santiago. Junto a Jorge Aular y Julio Parra salió a buscar peloteros, y así llegaron Antonio Olivares, Juan Chirinos, Julio Piñeiro, Darío González, Accemed García, Kelvin Boscán y otros. En Cerro Navia logramos un tercer lugar, y lo más importante: volvimos a ser un equipo."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-lineup-final.jpg",
+          "pie": "Lineup en mano: el regreso a La Ligua para buscar la corona"
+        },
+        {
+          "t": "h",
+          "x": "La temporada de la Copa City 9"
+        },
+        {
+          "t": "p",
+          "x": "Con ese grupo renovado regresamos a La Ligua para disputar la primera Copa City 9. La fase regular terminó con siete victorias y dos derrotas, el segundo lugar de la tabla y la ofensiva más productiva del torneo: 113 carreras anotadas y 66 recibidas."
+        },
+        {
+          "t": "p",
+          "x": "Hubo tardes para el recuerdo, como el 15 a 5 sobre Bombarderos en la fase regular. También hubo lecciones de humildad: nuestro hermano menor, Máster Pumas, nos ganó 21 a 16, y pocas derrotas se han celebrado tanto en casa."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-choque-manos.jpg",
+          "pie": "Cada carrera se celebró como la primera"
+        },
+        {
+          "t": "h",
+          "x": "La clave: una defensa de campeón"
+        },
+        {
+          "t": "p",
+          "x": "Una de las claves de este título fue la defensa. Durante varios torneos nos faltó una defensiva sólida que nos permitiera dar el salto de calidad, y esta temporada por fin la consolidamos. Parte de esa gran defensa se debe a la llegada de jugadores de la talla de Cristian Toro y David Munares en los jardines, este último además el bate más peligroso de Pumas; de un segunda base como Alexis Colina, y del mejor campocorto que ha tenido Pumas de Salamanca: Daniel Romero. Y eso son palabras mayores, porque por este equipo han pasado muy buenos campocortos. Que Romero sea el mejor de todos dice mucho de su calidad: nos dio la solvencia defensiva que nos venía faltando para conquistar títulos."
+        },
+        {
+          "t": "p",
+          "x": "En la postemporada el equipo mostró su mejor versión. En semifinales blanqueamos 9 a 0 a Bravos de La Calera, con 13 ponches de Antonio Olivares. En la gran final vencimos 13 a 5 a Bombarderos de Illapel, con el primer back-to-back-to-back de la historia de la liga, obra de Daniel Romero, David Munares y Antonio Olivares. Daniel Romero se consolidó como el mejor campocorto del campeonato. David Munares llegó para dejar su marca en apenas tres juegos. Wilmer Borjas fue el líder de siempre, y la vieja guardia de Maldoni Rebollo y Howard González sostuvo el alma de este equipo."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-bateria.jpg",
+          "pie": "Complicidad hasta el último out"
+        },
+        {
+          "t": "p",
+          "x": "Así llegó la octava estrella de Pumas de Salamanca."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-campeones.jpg",
+          "pie": "Pumas de Salamanca, campeón de la primera Copa City 9"
+        },
+        {
+          "t": "h",
+          "x": "Máster Pumas, el hermano menor"
+        },
+        {
+          "t": "p",
+          "x": "Este título también es de nuestro segundo equipo, Máster Pumas. Merecen un reconocimiento especial Argenis Soto, Roger Palmera, Manuel Portillo, Mackenney, Ramón Rodríguez, Johan Quevedo, Carlos Rivero, Carlos Reyes, Moisés Rivero, Jordan Chacón y tantos otros que lo dieron todo por la segunda camiseta de Pumas. Sin ellos, esta familia no estaría completa."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-circulo-espera.jpg",
+          "pie": "En el círculo de espera, otra generación felina"
+        },
+        {
+          "t": "h",
+          "x": "Gracias a nuestra barra"
+        },
+        {
+          "t": "p",
+          "x": "Ningún título se gana solo en el terreno. Un agradecimiento especial a nuestra barra, a nuestras esposas, a nuestros hijos y a todos los que nos acompañaron en cada juego, tanto en las gradas como en las transmisiones en vivo. Cada aplauso, cada mensaje en el chat y cada domingo de viaje junto a nosotros también están en esta estrella."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-barra-esposas.jpg",
+          "pie": "Nuestras esposas, el alma de la barra felina"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-old-mascota-barra.jpg",
+          "pie": "La barra felina, junto a la mascota de Pumas"
+        },
+        {
+          "t": "h",
+          "x": "Pumas, una familia"
+        },
+        {
+          "t": "p",
+          "x": "Ocho años después de aquel bate Easton, de las cinco pelotas usadas y del guante Tamanaco, Pumas de Salamanca es campeón de la Copa City 9. Pero el título es lo de menos. Lo que de verdad hemos construido es una familia: la de los que están, la de los que se fueron a otros países, la de los que hoy juegan en el equipo rival y la de los que ya no están con nosotros."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-old-municipalidad.jpg",
+          "pie": "Del rojo y verde de los inicios al blanco de Los Pumas: distintas camisetas, el mismo corazón"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-trofeo-grupo.jpg",
+          "pie": "La familia felina, con el trofeo de campeón"
+        },
+        {
+          "t": "cita",
+          "x": "A cada pelotero que alguna vez se puso esta camiseta: esta estrella también es suya."
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-capitan-trofeo.jpg",
+          "pie": "La celebración también fue en pareja"
+        },
+        {
+          "t": "img",
+          "id": "assets/noticias/pf-trofeo-en-alto.jpg",
+          "pie": "El trofeo en alto, rumbo a casa"
+        },
+        {
+          "t": "p",
+          "x": "Pumas, una familia."
+        },
+        {
+          "t": "p",
+          "x": "Migner Acosta Yánez, fundador de Pumas de Salamanca"
+        },
+        {
+          "t": "p",
+          "x": "Fotografías: @jdfotografias_94 en Instagram y archivo de Pumas de Salamanca."
+        }
+      ]
+    },
     {
       "id": "final-copa-city-9-pumas-campeon",
       "tipo": "noticia",
