@@ -631,7 +631,7 @@ window.SITIO = {
         },
         {
           "t": "p",
-          "x": "La decisión quedó entre dos nombres: el puma y el guanaco, otro animal propio de la zona, cuyo nombre viene del quechua wanaku (en textos antiguos también aparece escrito «huanaco»). Como dato curioso, estuvimos a punto de llamarnos los Guanacos de Salamanca. Al final se impuso la garra felina, y así nacieron los Pumas de Salamanca."
+          "x": "La decisión quedó entre dos nombres: el puma y el guanaco, otro animal propio de la zona. Como dato curioso, estuvimos a punto de llamarnos los Guanacos de Salamanca. Al final se impuso la garra felina, y así nacieron los Pumas de Salamanca."
         },
         {
           "t": "h",
