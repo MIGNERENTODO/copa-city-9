@@ -623,6 +623,18 @@ window.SITIO = {
         },
         {
           "t": "h",
+          "x": "¿Por qué Pumas?"
+        },
+        {
+          "t": "p",
+          "x": "Mucha gente nos pregunta por qué elegimos el nombre Pumas. Cuando estábamos fundando el equipo buscábamos un nombre que identificara la garra y la pasión por el juego, pero que al mismo tiempo representara algo del país que nos recibe: Chile. El puma es uno de los felinos que representan la zona; de hecho, en la cordillera de Salamanca habitan bastantes pumas."
+        },
+        {
+          "t": "p",
+          "x": "La decisión quedó entre dos nombres: el puma y el guanaco, otro animal propio de la zona. Como dato curioso, estuvimos a punto de llamarnos los Guanacos de Salamanca. Al final se impuso la garra felina, y así nacieron los Pumas de Salamanca."
+        },
+        {
+          "t": "h",
           "x": "Un club de amigos"
         },
         {
